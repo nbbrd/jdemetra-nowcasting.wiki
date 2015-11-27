@@ -1,6 +1,6 @@
 # JDemetra+ _Nowcasting_ #
 
-**Nowcasting** is often defined as the prediction of the present, the very near future and the very recent past. The plug-in developed at the National Bank of Belgium helps to operationalize the process of nowcasting. It can be used to specify and estimate dynamic factor models and visualize how the real-time dataflow updates expectations, as for instance in [Banbura and Modugno (2010)](http://markdownpad.com). The software can also be used to perform pseudo out-of-sample forecasting evaluations that consider the calendar of data releases, contributing to the formalization of the nowcasting problem originally proposed by  [Giannone, _et al_. (2008)](http://markdownpad.com) or [Evans (2005)](http://markdownpad.com). 
+**Nowcasting** is often defined as the prediction of the present, the very near future and the very recent past. The plug-in developed at the National Bank of Belgium helps to operationalize the process of nowcasting. It can be used to specify and estimate dynamic factor models and visualize how the real-time dataflow updates expectations, as for instance in [Banbura and Modugno (2010)](https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1189.pdf). The software can also be used to perform pseudo out-of-sample forecasting evaluations that consider the calendar of data releases, contributing to the formalization of the nowcasting problem originally proposed by  [Giannone, _et al_. (2008)](https://ideas.repec.org/a/eee/moneco/v55y2008i4p665-676.html) or [Evans (2005)](http://www.nber.org/papers/w11064.pdf). 
 
 Examples constructed or replicated with JDemetra+:
 
@@ -38,16 +38,16 @@ In this example we have variables observed at the monthly and quarterly frequenc
 
 -   Variables expressed in terms of monthly growth rates can be linked to a factor representing the underlying monthly growth rate of the economy if "M" is selected
  
-<html><center>![M](./images/M.png)</center></html>
+<html><center>![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/M.png)</center></html>
 
 -   Monthly or quarterly variables that are correlated with the the underlying quarterly growth rate of the economy can be linked to a weighted average _of the factors representing the underlying monthly growth rate of the economy_. Such a weighted average is meant to represent quarterly growth rates, and it is implemented by selecting "Q":
  
-<html><center>![M](./images/Q.png)</center></html>
+<html><center>![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/Q.png)</center></html>
 
 
 -   The variables can also be linked to the cumulative sum of the last 12 monthly factors. If the model is designed in such a way that the monthly factors represent monthly growth rates, the resulting cumulative sum boils down to the year-on-year growth rate. Thus, variables expressed in terms of year-on-year growth rates or surveys that are correlated with the year-on-year growth rates of the reference series should be linked to the factors using this link:
 
-<html><center>![M](./images/YoY.png)</center></html>
+<html><center>![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/YoY.png)</center></html>
 
 
 **The factor loading structure** can incorporate zero restrictions. Users should simply select which factors load on which variables. The following example helps to define a measurement equation for a very simple model for nowcasting German GDP:
@@ -55,7 +55,7 @@ In this example we have variables observed at the monthly and quarterly frequenc
 
 
 ####3.2. Define the transition equation####
-The so-called transition equation is a representation of the r underlying factors in terms of a vector autoregressive model of order p. Both parameters can be determined by clicking on the  `tools`  ![M](./images/preferences-system_16x16.png)  option of Model tab.
+The so-called transition equation is a representation of the r underlying factors in terms of a vector autoregressive model of order p. Both parameters can be determined by clicking on the  `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png)  option of Model tab.
 
 
 ####3.3. Save your workspace and model specifications ####
@@ -67,7 +67,7 @@ The name of our new model residing in our workspace ("Dfm1", by default) can be 
 ####3.4. In practice: Build your model in 3 minutes ####
 The following video shows how to execute all the steps mentioned in this section. We first load the data, then specify the model, and finally save the workspace and the model. It will only take 3 minutes because the input data does not require any transformation, thereby the column "Series transformations" is left blank. Notice, however, that the "Factors transformation" column needs to be manipulated to make sure the measurement equation is correctly specified. 
 
-![M](./images/BuildModel.gif )
+![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/BuildModel.gif )
 
 
 ###4. Modifying an _existing model_###
