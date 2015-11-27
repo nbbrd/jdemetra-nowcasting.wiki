@@ -24,7 +24,9 @@ Let's first load the data. Alternative formats are supported. If you work with d
 
 The so-called state-space representation of the factor model is written as follows:
 
-![Statespace](.wiki/images/statespace.png)
+![Statespace](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/statespace.png)
+
+
 
 where the measurement equation links the N observables to the r underlying factors. Those factors, as shown in the second equation, follow a VAR of order p.
 
