@@ -53,7 +53,6 @@ In this example we have variables observed at the monthly and quarterly frequenc
  
  
 -   The variables can also be linked to the cumulative sum of the last 12 monthly factors. If the model is designed in such a way that the monthly factors represent monthly growth rates, the resulting cumulative sum boils down to the year-on-year growth rate. Thus, variables expressed in terms of year-on-year growth rates or surveys that are correlated with the year-on-year growth rates of the reference series should be linked to the factors using this link:
- 
 <html><center>![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/YoY.png)</center></html>
  
 
@@ -108,44 +107,3 @@ Here, we assume that the input data has already been refreshed in you Excel file
 The option, "archive" can be used to freeze the data, but it locks the model at the same time. A model that is locked cannot be re-estimated and its specification cannot change. This is a way to make sure that someone borrowing the model does not change its properties accidentally. As it will be explained later on, re-estimating the model parameters is not necessary before updating the forecasts. 
 
 **Tip:** Archived models can be "unlocked" in order to re-estimate their parameters, but also to change their specification (N, r, and p). The "remove last archive" option redefines the model specification and data that had been saved before the last archive action.
-
-
-## Estimation  ##
-###1. Options ###
-By clicking on the `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png)  option of **Processing** tab, you can combine select the options to estimate the parameters.  Once selected, you can click on the `estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)  to proceed with the estimation. The estimation results can be deleted by clicking on the `clear` icon ![Clear](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/edit-clear_16x16.png). This action ensures that previous results, including the sample means, are completely erased and are not used in the estimation as starting values.
-
- ![NumOptim](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ProcessingTab.png)  
-
-Numerical optimization and the EM algorithm play the most important role, and they can be combined. 
-Let's look at two different ways to estimate the large dynamic factor model for the euro area described before, which has five factors (r=5) and two lags (p=2):
-
-**Numerical Optimization**
-
-- STEP 1: Principal components (PC) to extract the factors and run OLS regressions to get Z, R,A, and Q
-- **STEP 2**:Use PC as starting value of a **numerical optimization procedure** (Levenberg-Marquardt) for the _pseudo-likelihood  (p=1)_. 
-Not necessary to iterate until convergence: in this exaple, 15 iterations.
-- **STEP 3**: Use the estimator obtained in the previous step as a starting value of the **numerical optimization procedure** for the true likelihood (p=2 in this example).  The algorithm stops when the percentage likelihood does not increase by more than 1.0E-9. This value can be changed.
-
-<center>![NumOptim](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/NumOptim.png) </center>
-
-**Expectations-Maximization algorithm**  
-
-- STEP 1: Principal components (PC) to extract the factors and run OLS regressions to get Z, R,A, and Q
-- **STEP 2**:Use PC as an initial condition for the EM algorithm and run it until the percentage likelihood does not increase by more than 1.0E-9. This algorithm,  considers the analytical form of the first order conditions of the (expected) likelihood maximization problem, may converge very slowly when it is exploring the neighbourhood of the maximum likelihood solution.
-- STEP 3: This final step may help to converge faster, but the results may be driven by the outcome of the previous EM step. We use the estimator obtained in STEP 2 as a starting value of the optimization procedure for the likelihood. Here, simplified model iterations is set to zero  so that the likelihood continues improving until convergence.
-
-<center>![EMOptim](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EMOptim.png) </center>
-
-**Some Tips** 
-
-- **No rules of thumb**. For very large models, it may be useful to use the EM algorithm before the numerical optimization procedure. However, for the relatively large model used here (101 variables available until 1999, r=5 and p=2), the numerical optimization strategy has proved to be more efficient, although this difference disappears when the full sample, which includes the Great Recession, is used in the estimation.  
-
-<center>![LikelihoodEvolution](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/LikelihoodEvolution.png) </center>
-
-- **Principal components**. Both estimation options described here start with parameter values obtained with principal components. A final run of the EM algorithm is also possible, but useless in practice.  Using the EM results as starting values for numerical optimization, as illustrated here, is standard practice, but not the other way round.
-
-- **Running the model without re-estimating the parameters**. When  all the options inside `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png) are checked out, the model parameters are not re-estimated, but only the Kalman filter and smoother are run to recalculate the factors without any modification in the model parameters. The estimation options become unchecked by default when you refresh your data. To put it simply, consider the factors as a weighted average of the data. When new data arrives, the factors can be recalculated using the same weights. This leads to new forecasts, even if the model parameters have not been re-estimated. 
-
-
-###2. Results ###
-[to be completed]
