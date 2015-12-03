@@ -19,7 +19,7 @@ Here we show how to generate a model. Go to the menu STATISTICAL METHODS and sel
  
 Let's first load the data. Alternative formats are supported. If you work with data on excel, just make sure the dates are in the first column and the name of the series is in the first row:
  
-- Go to the Providers window, select Spreadsheets (`right click`) and "Open" your file. The excel file with the data an be downloaded here:  ![SaveWorkspace](./Models and Data/GermanExample.xlsx) 
+- Go to the Providers window, select Spreadsheets (`right click`) and "Open" your file. The excel file with the data an be downloaded  [here](https://github.com). 
 - Select the sheets that contains your data and copy each series or the whole sheet into the model space (use the `drag and drop` command).
 
  ![LoadData](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/LoadNewData.gif)
@@ -107,3 +107,5 @@ Here, we assume that the input data has already been refreshed in you Excel file
 The option, "archive" can be used to freeze the data, but it locks the model at the same time. A model that is locked cannot be re-estimated and its specification cannot change. This is a way to make sure that someone borrowing the model does not change its properties accidentally. As it will be explained later on, re-estimating the model parameters is not necessary before updating the forecasts. 
 
 **Tip:** Archived models can be "unlocked" in order to re-estimate their parameters, but also to change their specification (N, r, and p). The "remove last archive" option redefines the model specification and data that had been saved before the last archive action.
+
+
