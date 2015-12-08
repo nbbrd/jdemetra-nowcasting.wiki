@@ -41,7 +41,7 @@ Forecasts based on the information set used in the estimation stage:
 - `FORECAST UNCERTAINTY` plots out-of-sample forecasts for the transformed data, including a forecasting interval that represents the sum of the  uncertainty resulting from all news to come and the variance of the measurement errors. 
 - `NEWS UNCERTAINTY` plots out-of-sample forecasts for the transformed data, including a forecasting interval that represents only the  uncertainty resulting from all news to come. Estimates of past values or missing observations are also displayed. In those cases, the bounds represents the uncertainty of the signal extraction problem.
 
-	![NewsUncertainty](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/AnalysisIRF.gif)
+	![NewsUncertainty](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/NewsUncertainty.gif)
 
 ####The **"Forecasts Simulation"** branch####
 This the last branch of the results. It contains data and graphs  only if simulations based on recursive or rolling estimation schemes have taken place. This part will be discussed in detail in the [Real-Time simulation]() section.
