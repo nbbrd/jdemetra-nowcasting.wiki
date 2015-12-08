@@ -13,7 +13,7 @@ It contains information regarding the model specification, estimation options an
 
 ####The **"Estimation"** branch####
 
-It contains all the estimathttps://github.com/nbbrd/jdemetra-nowcasting/wiki/ion results.
+It contains all the estimaton results.
 
 - `MODEL`: factor loadings and variance of the idiosyncratic components {Z,R}, transition matrix for the factor an innovations covariance matrix {A1,…,Ap,Q}
 - `SHOCKS DECOMPOSITION` from Choleski factorization of Q (the VAR innovations covariance). Such decomposition is shown in the image above for the variable industrial production in the euro area (demeaned or centered around zero). The difference between the signal extracted by the model and the actual data is an estimator of the idiosyncratic component (Noise) at each point in time. The factor accounting for the largest contribution in the signal is the first one (F1). The graph also shows that other two factors (F2 and F6) have also played a role during the Great Recession. Click on the name of the variable to visualize the same graph for other indicators, and scroll or click on the graph to zoom in (left) and out (right). 
