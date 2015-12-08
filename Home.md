@@ -14,15 +14,15 @@ Examples constructed or replicated with JDemetra+:
 
 1.[Open Workspace, Models, and Refresh Data (`MODEL tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/BasicActions) 
 
-2.[Estimation (`PROCESSING tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation.md)
+2.[Estimation (`PROCESSING tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation)
  
-3.[Estimation Output (`OUTPUT tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/EstimationResults.md)
+3.[Estimation Output (`OUTPUT tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/EstimationResults)
 
-4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/EstimationExamples.md)	
+4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/EstimationExamples)	
 
-5.[News Analysis (`NEWS tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News.md)
+5.[News Analysis (`NEWS tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 	
-6.[Real-Time Simulation (`SIMULATION tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil.md)
+6.[Real-Time Simulation (`SIMULATION tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
  
 ##Overview##
  ![OverviewTags](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OverviewTabs.gif) 
