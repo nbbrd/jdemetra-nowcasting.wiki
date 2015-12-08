@@ -18,7 +18,7 @@ Examples constructed or replicated with JDemetra+:
  
 3.[Estimation Output (`OUTPUT tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
 
-4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
+4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 
 5.[News Analysis (`NEWS tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 	
