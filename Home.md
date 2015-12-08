@@ -12,8 +12,7 @@ Examples constructed or replicated with JDemetra+:
 ![MainTabs](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/MainTabs.png) 
 
 
-
-1.[Open Workspace, Models, and Refresh Data (`MODEL tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/BasicActions.md) 
+1.[Open Workspace, Models, and Refresh Data (`MODEL tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/BasicActions) 
 
 2.[Estimation (`PROCESSING tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation.md)
  
