@@ -1,17 +1,17 @@
 
 ##Example 1: simple model comparisons##
-In the section 	[Estimation]() we have discussed an example where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We concluded, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. Here, we will compare the resulting output of both approaches, which consider exactly the same model specification. Before tackling the subject of [real-time simulations ](), we can already have an overview of the two models by answering two simple questions :
+In the section 	[Estimation]() we have discussed an example where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We concluded, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. Here, we will compare the resulting output of both approaches, which consider exactly the same model specification. Before tackling the subject of [real-time simulations ](), we can already have an overview of the two models by answering  questions of this type:
 
 -Which method provides us with a better in-sample fit for GDP growth?
 
 -What are the essential differences between both models ? 
 
-All the results available in the output tab can be compared across models using the graphical tools available in JDemetra+ (e.g. Tools>Container>Chart). Note that the data underlying all the graphs can also be copied and pasted to Excel, so users have some flexibility to analyse the results and perform exercises such as the one described here.
 
 ###Which method provides us with a better in-sample fit for GDP growth?###
-We first open the two model tabs, and then we compare actual GDP growth with the signal extracted using the the two alternative estimation methods:
+All the results available in the output tab can be compared across models using the graphical tools available in JDemetra+ (e.g. Tools>Container>Chart). Note that the data underlying all the graphs can also be copied and pasted to Excel, so users have some flexibility to analyse the results and perform exercises such as the one described here. We first open the two model tabs, and then we compare actual GDP growth with the signal extracted using the the two alternative estimation methods:
 
 ![CompareFitGDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/CompareFitGDP.gif)
+
 As mentioned earlier, Actual GDP growth is plotted at the middle of the quarter, so we have the wrong impression that it leads the signal, which is plotted for every month, and represents a weighted average of the factors. Still, it is very clear from the picture that the numerical procedure results on a signal that accounts for  high frequency fluctuations of GDP growth, while the signal obtained with numerical optimization is smoother.  The standard deviations of the difference between the actual data and the signal (i.e. the residual) are equal to 0.23 and 0.12, respectively. Those residuals can be further analysed by clicking on the branch "residuals" inside `FIT`.
 
 
