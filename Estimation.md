@@ -1,4 +1,4 @@
-## Estimation  ##
+## Estimation with Maximum Likelihood ##
 ###1. Options ###
 By clicking on the `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png)  option of **Processing** tab, you can combine select the options to estimate the parameters.  Once selected, you can click on the `estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)  to proceed with the estimation. The estimation results can be deleted by clicking on the `clear` icon ![Clear](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/edit-clear_16x16.png). This action ensures that previous results, including the sample means, are completely erased and are not used in the estimation as starting values.
 
@@ -24,29 +24,32 @@ Not necessary to iterate until convergence: in this exaple, 15 iterations.
 - STEP 3: This final step may help to converge faster, but the results may be driven by the outcome of the previous EM step. We use the estimator obtained in STEP 2 as a starting value of the optimization procedure for the likelihood. Here, simplified model iterations is set to zero  so that the likelihood continues improving until convergence. 
 ![EMOptim](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EMOptim.png) 
 
-**TIPS** 
+**Some tips** 
 
-- **No rules of thumb**. For very large models, it may be useful to use the EM algorithm before the numerical optimization procedure. However, for the relatively large model used here (101 variables available until 1999, r=5 and p=2), the numerical optimization strategy has proved to be more efficient, although this difference disappears when the Great Recession is included in the estimation.
-<center>![LikelihoodEvolution](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/LikelihoodEvolution.png) </center>
+- **Estimation by blocks**: The model parameters are divided in two blocks: {Z,R} and {A1,…,Ap,Q}. While the EM algorithm requires one iteration per block, the numerical optimization allows us to set the number of iterations desired per block, which is equal to 5 in this example.
+
+- **Mixed estimation**: The mixed estimation option alternates between the iterations for the VAR block: {A1,…,Ap,Q} alone and simultaneous iterations for the two blocks.
+
 
 - **Principal components**. Both estimation options described here start with parameter values obtained with principal components. 
 
 - **Use EM before Numerical** Using the EM results as starting values for numerical optimization, as illustrated here, is standard practice, but not the other way round. A final run of the EM algorithm is also possible, but useless in practice.  
 
+
+- **No rules of thumb**. For very large models, it may be useful to use the EM algorithm before the numerical optimization procedure. However, for the relatively large model used here (101 variables available until 1999, r=5 and p=2), the numerical optimization strategy has proved to be more efficient, although this difference disappears when the Great Recession is included in the estimation.
+<center>![LikelihoodEvolution](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/LikelihoodEvolution.png) </center>
+
 - **Running the model without re-estimating the parameters**. When  all the options inside `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png) are checked out, the model parameters are not re-estimated by clicking  on the `estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png). This only triggers the Kalman filter and smoother to update the factors without any modification in the model parameters. The estimation options become unchecked by default when you refresh your data. To put it simply, consider the factors as a weighted average of the data. When new data arrives, the factors can be recalculated using the same weights. This leads to new forecasts, even if the model parameters have not been re-estimated. 
 
 
-###2. Results ###
-[to be completed]
+###2. Example ###
+The following video shows how to proceed with the estimation of a large dynamic factor model with r=7 factors and p=3 lags accounting for the dynamics of N=101 indicators. This model has a relatively large number of parameters that have to be estimated. Also, the size of the state equation is very large (7x3x**5**=105 )because quarterly variables load on a weighted average of the last **five** factors, as discussed in the page [Build a Nowcasting Model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Build a Nowcasting Model) (section 3.1). 
+
+![Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EstimationIter.gif) 
 
 
-## Reading News  ##
-[to be completed]
-###The concept ###
-###Example based on US data ###
+The information displayed at shows a continuous increase in the likelihood, with large improvements during the numerical optimization process, particularly at the first step of each block of five iterations. 
 
-## Real-Time Simulation  ##
-[to be completed]
-###Incorporating the calendar of release dates###
-###Evaluation of point forecasts###
-###Nowcasting uncertainty###
+**Estimation speed** depends on the size of the model. Models with one or two factors will be estimated in less than five seconds, also when the number of variables is large. However, the estimation of models like the one used in this example may take about 30 minutes to converge. 
+
+ 
