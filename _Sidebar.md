@@ -5,8 +5,7 @@
 
 3.[Estimation Output ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
 
-4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-
-nowcasting/wiki/https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
+4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 
 5.[News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 
