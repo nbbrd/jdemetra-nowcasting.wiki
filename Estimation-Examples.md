@@ -14,39 +14,38 @@ As mentioned earlier, Actual GDP growth is plotted at the middle of the quarter,
 
 It is left as an exercise to look at "Signal vs Data" in `FIT` to verify that in this example the model based on the EM algorithm obtains factors that account for a large proportion of the variance of GDP growth and survey data, while the model based on numerical optimization tuns out to yields a better fit for oil prices at the cost of accounting for a smaller fraction of GDP growth, as highlighted above. 
 
-
-
-
-##Example 2: Conditional forecasts ##
-
-
-The two alternative parameter estimates corresponding to the same model ([see exanpe above]()) can imply alternative ways to read the economy. The exercise described below serves as an introduction to the two topics that will be discussed later on:
- [Reading News]()
-and  [Real-Time Simulations ]()
-
 As more and more data enters the model, both estimation procedures turn out to yield exactly the same parameter estimates, so both models turn out to be equivalent. However, that information was not revealed to us in 1999 with the hypothetical information set that we are using to estimate this model. In general, one should be aware of the following issues:
 
 
 - We know that a good in-sample fit for GDP growth does not guarantee that the model will work out-of-sample. 
 - Two alternative parameter estimates may be translated into alternative correlation patterns in the data, which implies two different ways to read the economy.
 
-The last point can be illustrated in a very simple way. Suppose that GDP and all hard data stops being published from 1999 onwards and we have to obtain a simple estimate of growth for the euro area on the basis of Surveys and financial data.  Can we count on both models to extract the growth signal during the Great recession? In practice, we need to calculate the expected growth rate conditional on the surveys and financial variables available for the whole sample, and compare those results with the rates that took place in reality. This problem of conditional forecasting is from a computational point of view equivalent to the problem of nowcasting, which will be treated in [real-time simulations ](), but at this stage there are only two concepts that need to be defined:
+
+##Example 2: Conditional forecasts ##
+
+
+The two alternative parameter estimates corresponding to the same model ([see example above]()) can imply alternative ways to read the economy. The exercise described below serves as an introduction to the two topics that will be discussed later on:
+ [Reading News]()
+and  [Real-Time Simulations ]()
+
+This problem of conditional forecasting is from a computational point of view equivalent to the problem of nowcasting, which will be treated in [real-time simulations ](), but at this stage there are only two concepts that need to be defined:
 
 1. Unconditional forecast: E[GDP(t+h)  | Info available in October 1999 ]
 2. Conditional forecast: E[GDP(t+h)  | Info available in October 1999 + Surveys and Financial data until T  ]. 
 
-###Results###
-
-It turns out that the model with the highest likelihood is also the one that  most realistic conditional expectations for growth. 
-
-![Scenario](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/Scenario.png)
-
+This idea can be understood as follows. Suppose that GDP and all hard data stops being published from 1999 onwards and we have to obtain a simple estimate of growth for the euro area on the basis of Surveys and financial data.  Can we count on both models to extract the growth signal during the Great recession? In practice, we need to calculate the expected growth rate conditional on the surveys and financial variables available for the whole sample, and compare those results with the actual growth rates of the economy. 
 
 ###How to calculate the conditional forecasts in this example?###
 
 -  Update in your excel file all the series you want to incorporate in your conditioning information set, e.g. realizations of surveys and financial data in our example, but it could also be done with assumptions regarding the evolution of those variables.
 -  Refresh your data  ([remember how to do it]())
 -  Click on the green arrow of the processing tab (`estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)) to re-run the model with the refreshed data. This action triggers a run of the kalman smoother, since the estimation options are, by default, unchecked after refreshing.
+
+###Results###
+
+It turns out that the model with the highest likelihood is also the one that  whose conditional expectations for growth are most comparable to the reality. 
+
+![Scenario](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/Scenario.png)
 
 ####Understanding the results####
 
