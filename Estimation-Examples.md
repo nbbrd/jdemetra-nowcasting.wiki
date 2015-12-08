@@ -1,11 +1,6 @@
 
 ##Example 1: simple model comparisons##
-In the section 	[Estimation]() we have discussed an example where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We concluded, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. Here, we will compare the resulting output of both approaches, which consider exactly the same model specification. Before tackling the subject of [real-time simulations ](), we can already have an overview of the two models by answering  questions of this type:
-
--Which method provides us with a better in-sample fit for GDP growth?
-
--What are the essential differences between both models ? 
-
+In the section 	[Estimation]() we have discussed an example where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We concluded, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. Here, we will compare the resulting output of both approaches, which consider exactly the same model specification. Before tackling the subject of [real-time simulations ](), we can already have an overview of the two models by answering  questions such as the ones proposed below.
 
 ###Which method provides us with a better in-sample fit for GDP growth?###
 All the results available in the output tab can be compared across models using the graphical tools available in JDemetra+ (e.g. Tools>Container>Chart). Note that the data underlying all the graphs can also be copied and pasted to Excel, so users have some flexibility to analyse the results and perform exercises such as the one described here. We first open the two model tabs, and then we compare actual GDP growth with the signal extracted using the the two alternative estimation methods:
@@ -40,14 +35,6 @@ The last point can be illustrated in a very simple way. Suppose that GDP and all
 1. Unconditional forecast: E[GDP(t+h)  | Info available in October 1999 ]
 2. Conditional forecast: E[GDP(t+h)  | Info available in October 1999 + Surveys and Financial data until T  ]. 
 
-###How to calculate the conditional forecasts?###
-
--  Update in your excel file all the series you want to incorporate in your conditioning information set, e.g. realizations of surveys and financial data in our example, but it could also be done with assumptions regarding the evolution of those variables.
--  Refresh your data  ([remember how to do it]())
--  Click on the green arrow of the processing tab (`estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)) to re-run the model with the refreshed data. This action triggers a run of the kalman smoother, since the estimation options are, by default, unchecked after refreshing.
-
-
-
 ###Results###
 
 It turns out that the model with the highest likelihood is also the one that  most realistic conditional expectations for growth. 
@@ -55,6 +42,11 @@ It turns out that the model with the highest likelihood is also the one that  mo
 ![Scenario](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/Scenario.png)
 
 
+###How to calculate the conditional forecasts in this example?###
+
+-  Update in your excel file all the series you want to incorporate in your conditioning information set, e.g. realizations of surveys and financial data in our example, but it could also be done with assumptions regarding the evolution of those variables.
+-  Refresh your data  ([remember how to do it]())
+-  Click on the green arrow of the processing tab (`estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)) to re-run the model with the refreshed data. This action triggers a run of the kalman smoother, since the estimation options are, by default, unchecked after refreshing.
 
 ####Understanding the results####
 
@@ -64,12 +56,12 @@ Because of the dependence of all indicators on five common factors, understandin
 
 ####Which model yields the best forecasts?####
 
-We have compared the performance of two models at forecasting GDP growth over the Great Recession, and concluded by looking at a simple graph that one of the models is clearly superior. However, a more systematic evaluation of the forecasts would be required ([real-time simulations ]()) if we aim to tackle the following questions:
+We have compared the performance of two models at forecasting GDP growth over the Great Recession, and concluded by looking at a simple graph that one of the models is clearly superior. However, a more systematic evaluation of the forecasts would be required ([real-time simulations ]()) if we aim to answer questions such as:
 
-- Which forecasts are better for the very short run and for the mediun run? 
+- Which model produces better GDP forecasts two months before the official release?
 - How does forecasting uncertainty decrease when more and more information enters the information set?
- 
-   
+- etc 
+
 
 
 
