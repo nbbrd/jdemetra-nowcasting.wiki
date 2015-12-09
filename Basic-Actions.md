@@ -15,7 +15,7 @@ This figure shows how to open the worskpace containing the three models and subs
 
 `Large DFM (r=5, p=2) Data=first vintage, Est=NumOptim`  
 
-is active is displayed on the right-hand side window and it includes four different tabs (`MODEL`,`PROCESSING`,`OUTPUT`, `NEWS` and `SIMULATION` ), which will be described throughout this wiki.  
+is active is displayed on the right-hand side window and it includes four different tabs (MODEL, PROCESSING, OUTPUT, NEWS and SIMULATION), which will be described throughout this wiki.  
 
  ![OpeningModel](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OpenModel.gif) 
  
