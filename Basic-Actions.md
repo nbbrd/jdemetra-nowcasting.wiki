@@ -11,6 +11,8 @@ Open the workspace **BM2014_JAE**, which contains three different versions of th
 - The second model is exactly the same. The only difference is that it will be estimated using the Expectation-Maximization (EM) algorithm.
 - The last model is again identical, but it is estimated using the whole sample. 
 
+Before proceeding, make sure you are aware that the long name we have chosen to 
+
  ![OpeningModel](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OpenModel.gif) 
  
 
