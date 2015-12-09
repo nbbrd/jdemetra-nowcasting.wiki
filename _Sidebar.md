@@ -1,14 +1,13 @@
+- [x] [Open Workspace, Models, and Refresh Data ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Basic-Actions) 
 
-1.[Open Workspace, Models, and Refresh Data ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Basic-Actions) 
+- [x] [Estimation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation)
 
-2.[Estimation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation)
+- [x] [Estimation Output ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
 
-3.[Estimation Output ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
+- [x] [Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 
-4.[Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
+- [x] [News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 
-5.[News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
-
-6.[Real-Time Simulation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
+- [x] [Real-Time Simulation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
  
  
