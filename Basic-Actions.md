@@ -11,12 +11,18 @@ Open the workspace **BM2014_JAE**, which contains three different versions of th
 - The second model is exactly the same. The only difference is that it will be estimated using the Expectation-Maximization (EM) algorithm.
 - The last model is again identical, but it is estimated using the whole sample. 
 
-Before proceeding, make sure you are aware that the long name we have chosen to 
+This figure shows how to open the worskpace containing the three models and subsequently activate on of them by double clicking on it.  Right clicking on any of the models included in the Worspace tab ()
+
+
+Notice that the model that is active is displayed on the right-hand side window and it includes four different tabs, which will be described throughout this wiki.  
 
  ![OpeningModel](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OpenModel.gif) 
  
-
-Users can specify and estimate as many different models as desired. 
+Now, in the general menu bar, you can see the name of the active model. Only one model can be activated at a time. By clicking on it, as shown below, you will have the following options:
+- Refresh
+- Archive
+- Remove last archieve
+- Unlock
 
 ###2. Refreshing the data to be read by the model ###
 Here, we assume that the input data has already been refreshed in you Excel file. Now, such data has to be read by the model in order to update the forecasts. In this video, you can see that the data appears with the label "frozen", which disappears after the "refresh" action has been executed.  
