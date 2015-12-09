@@ -6,10 +6,10 @@ Examples built with JDemetra+_Nowcasting_ :
  
 - [Nowcasting Belgium](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2427578), by de-Antonio-Liedo, NBB (_R&D_)
 - [US output-inflation interactions](http://fr.slideshare.net/DaviddeAntonioLiedo/a-realtime-forecasting-evaluation-library-for-jdemetra-45630748), by Charles, Maggi, Palate and de-Antonio-Liedo, NBB (_R&D_)
-- Nowcasting Euro Area GDP ([download model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models and Data/EA))
-- Nowcasting Spanish GDP  ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models and Data/ES))
-- Nowcasting German GDP ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models and Data/DE) or download [presentation]())
-- Forecasting models for business cycle indicators in all the European Union countries: [download data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models and Data/BDCOMP) and  feel free to add more data to build **your own** models.
+- Nowcasting Euro Area GDP ([download model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/EA/EA.rar))
+- Nowcasting Spanish GDP  ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/ES/ES.rar))
+- Nowcasting German GDP ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/DE/DE.rar) or download [presentation]())
+- Forecasting models for business cycle indicators in all the European Union countries: [download data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/BDCOMP/BDCOMP.rar) and  feel free to add more data to build **your own** models.
  
 ##Content##
 ![MainTabs](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/MainTabs.png) 
