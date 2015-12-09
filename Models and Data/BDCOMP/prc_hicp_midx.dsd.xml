@@ -1,0 +1,1276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Structure xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/message" xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/common" xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/compact" xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/cross" xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/generic" xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/query" xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/structure" xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/utility" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v2_0/message SDMXMessage.xsd">
+<Header>
+<ID>prc_hicp_midx_DSD</ID>
+<Test>false</Test>
+<Truncated>false</Truncated>
+<Name xml:lang="en">prc_hicp_midx_DSD</Name>
+<Prepared>2015-11-16T08:43:48</Prepared>
+<Sender id="EUROSTAT">
+<Name xml:lang="en">EUROSTAT</Name>
+</Sender>
+<Receiver id="XML">
+<Name xml:lang="en">XML File</Name>
+</Receiver>
+</Header>
+
+<CodeLists>
+<structure:CodeList id="CL_UNIT" agencyID="EUROSTAT" isFinal="true">
+<structure:Name xml:lang="en">Unit of measure</structure:Name>
+<structure:Name xml:lang="de">Maßeinheit</structure:Name>
+<structure:Name xml:lang="fr">Unité de mesure</structure:Name>
+<structure:Code value="I05">
+<structure:Description xml:lang="en">Index, 2005=100</structure:Description>
+<structure:Description xml:lang="de">Index, 2005=100</structure:Description>
+<structure:Description xml:lang="fr">Indice, 2005=100</structure:Description>
+</structure:Code>
+</structure:CodeList>
+<structure:CodeList id="CL_COICOP" agencyID="EUROSTAT" isFinal="true">
+<structure:Name xml:lang="en">Classification of individual consumption by purpose - 1998 (COICOP)</structure:Name>
+<structure:Name xml:lang="de">Klassifikation der Verwendungszwecke des Individualverbrauchs - 1998 (COICOP)</structure:Name>
+<structure:Name xml:lang="fr">Classification des fonctions de consommation des ménages - 1998 (COICOP)</structure:Name>
+<structure:Code value="CP00">
+<structure:Description xml:lang="en">All-items HICP</structure:Description>
+<structure:Description xml:lang="de">Gesamt-HVPI</structure:Description>
+<structure:Description xml:lang="fr">Ensemble ICPH</structure:Description>
+</structure:Code>
+<structure:Code value="CP01">
+<structure:Description xml:lang="en">Food and non-alcoholic beverages</structure:Description>
+<structure:Description xml:lang="de">Nahrungsmittel und alkoholfreie Getränke</structure:Description>
+<structure:Description xml:lang="fr">Produits alimentaires et boissons non alcoolisées</structure:Description>
+</structure:Code>
+<structure:Code value="CP011">
+<structure:Description xml:lang="en">Food</structure:Description>
+<structure:Description xml:lang="de">Nahrungsmittel</structure:Description>
+<structure:Description xml:lang="fr">Produits alimentaires</structure:Description>
+</structure:Code>
+<structure:Code value="CP0111">
+<structure:Description xml:lang="en">Bread and cereals</structure:Description>
+<structure:Description xml:lang="de">Brot und Getreideerzeugnisse</structure:Description>
+<structure:Description xml:lang="fr">Pain et céréales</structure:Description>
+</structure:Code>
+<structure:Code value="CP0112">
+<structure:Description xml:lang="en">Meat</structure:Description>
+<structure:Description xml:lang="de">Fleisch</structure:Description>
+<structure:Description xml:lang="fr">Viande</structure:Description>
+</structure:Code>
+<structure:Code value="CP0113">
+<structure:Description xml:lang="en">Fish and seafood</structure:Description>
+<structure:Description xml:lang="de">Fisch und Seelebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Poisson et aliment marin</structure:Description>
+</structure:Code>
+<structure:Code value="CP0114">
+<structure:Description xml:lang="en">Milk, cheese and eggs</structure:Description>
+<structure:Description xml:lang="de">Milch, Käse und Eier</structure:Description>
+<structure:Description xml:lang="fr">Lait, fromages et oeufs</structure:Description>
+</structure:Code>
+<structure:Code value="CP0115">
+<structure:Description xml:lang="en">Oils and fats</structure:Description>
+<structure:Description xml:lang="de">Öle und Fette</structure:Description>
+<structure:Description xml:lang="fr">Huiles et graisses</structure:Description>
+</structure:Code>
+<structure:Code value="CP0116">
+<structure:Description xml:lang="en">Fruit</structure:Description>
+<structure:Description xml:lang="de">Obst</structure:Description>
+<structure:Description xml:lang="fr">Fruits</structure:Description>
+</structure:Code>
+<structure:Code value="CP0117">
+<structure:Description xml:lang="en">Vegetables</structure:Description>
+<structure:Description xml:lang="de">Gemüse</structure:Description>
+<structure:Description xml:lang="fr">Légumes</structure:Description>
+</structure:Code>
+<structure:Code value="CP0118">
+<structure:Description xml:lang="en">Sugar, jam, honey, chocolate and confectionery</structure:Description>
+<structure:Description xml:lang="de">Zucker, Marmelade, Honig, Schokolade und Süßwaren</structure:Description>
+<structure:Description xml:lang="fr">Sucre, confitures, miel, chocolat et confiserie</structure:Description>
+</structure:Code>
+<structure:Code value="CP0119">
+<structure:Description xml:lang="en">Food products n.e.c.</structure:Description>
+<structure:Description xml:lang="de">Nahrungsmittel a.n.g.</structure:Description>
+<structure:Description xml:lang="fr">Produits alimentaires n.d.a.</structure:Description>
+</structure:Code>
+<structure:Code value="CP012">
+<structure:Description xml:lang="en">Non-alcoholic beverages</structure:Description>
+<structure:Description xml:lang="de">Alkoholfreie Getränke</structure:Description>
+<structure:Description xml:lang="fr">Boissons non alcoolisées</structure:Description>
+</structure:Code>
+<structure:Code value="CP0121">
+<structure:Description xml:lang="en">Coffee, tea and cocoa</structure:Description>
+<structure:Description xml:lang="de">Kaffee, Tee und Kakao</structure:Description>
+<structure:Description xml:lang="fr">Café, thé, cacao</structure:Description>
+</structure:Code>
+<structure:Code value="CP0122">
+<structure:Description xml:lang="en">Mineral waters, soft drinks, fruit and vegetable juices</structure:Description>
+<structure:Description xml:lang="de">Mineralwasser, Erfrischungsgetränke, Obst- und Gemüsesäfte</structure:Description>
+<structure:Description xml:lang="fr">Eau minérale, boissons gazeuses, jus de fruits et de légumes</structure:Description>
+</structure:Code>
+<structure:Code value="CP02">
+<structure:Description xml:lang="en">Alcoholic beverages, tobacco and narcotics</structure:Description>
+<structure:Description xml:lang="de">Alkoholische Getränke, Tabak und Narkotikum</structure:Description>
+<structure:Description xml:lang="fr">Boissons alcoolisées, tabac et narcotiques</structure:Description>
+</structure:Code>
+<structure:Code value="CP021">
+<structure:Description xml:lang="en">Alcoholic beverages</structure:Description>
+<structure:Description xml:lang="de">Alkoholische Getränke</structure:Description>
+<structure:Description xml:lang="fr">Boissons alcoolisées</structure:Description>
+</structure:Code>
+<structure:Code value="CP0211">
+<structure:Description xml:lang="en">Spirits</structure:Description>
+<structure:Description xml:lang="de">Branntwein</structure:Description>
+<structure:Description xml:lang="fr">Spiritueux</structure:Description>
+</structure:Code>
+<structure:Code value="CP0212">
+<structure:Description xml:lang="en">Wine</structure:Description>
+<structure:Description xml:lang="de">Wein</structure:Description>
+<structure:Description xml:lang="fr">Vins</structure:Description>
+</structure:Code>
+<structure:Code value="CP0213">
+<structure:Description xml:lang="en">Beer</structure:Description>
+<structure:Description xml:lang="de">Bier</structure:Description>
+<structure:Description xml:lang="fr">Bière</structure:Description>
+</structure:Code>
+<structure:Code value="CP022">
+<structure:Description xml:lang="en">Tobacco</structure:Description>
+<structure:Description xml:lang="de">Tabak</structure:Description>
+<structure:Description xml:lang="fr">Tabac</structure:Description>
+</structure:Code>
+<structure:Code value="CP03">
+<structure:Description xml:lang="en">Clothing and footwear</structure:Description>
+<structure:Description xml:lang="de">Bekleidung und Schuhe</structure:Description>
+<structure:Description xml:lang="fr">Articles d'habillement et articles chaussants</structure:Description>
+</structure:Code>
+<structure:Code value="CP031">
+<structure:Description xml:lang="en">Clothing</structure:Description>
+<structure:Description xml:lang="de">Bekleidung</structure:Description>
+<structure:Description xml:lang="fr">Articles d'habillement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0311">
+<structure:Description xml:lang="en">Clothing materials</structure:Description>
+<structure:Description xml:lang="de">Bekleidungsstoffe</structure:Description>
+<structure:Description xml:lang="fr">Tissus d'habillement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0312">
+<structure:Description xml:lang="en">Garments</structure:Description>
+<structure:Description xml:lang="de">Bekleidungsartikel</structure:Description>
+<structure:Description xml:lang="fr">Vêtements</structure:Description>
+</structure:Code>
+<structure:Code value="CP0313">
+<structure:Description xml:lang="en">Other articles of clothing and clothing accessories</structure:Description>
+<structure:Description xml:lang="de">Sonstige Bekleidungsartikel und -zubehör</structure:Description>
+<structure:Description xml:lang="fr">Autres articles vestimentaires et accessoires du vêtement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0314">
+<structure:Description xml:lang="en">Cleaning, repair and hire of clothing</structure:Description>
+<structure:Description xml:lang="de">Trockenreinigung, Reparatur und Miete von Bekleidung</structure:Description>
+<structure:Description xml:lang="fr">Nettoyage, réparation et location de vêtements</structure:Description>
+</structure:Code>
+<structure:Code value="CP032">
+<structure:Description xml:lang="en">Footwear</structure:Description>
+<structure:Description xml:lang="de">Schuhe</structure:Description>
+<structure:Description xml:lang="fr">Articles chaussants</structure:Description>
+</structure:Code>
+<structure:Code value="CP04">
+<structure:Description xml:lang="en">Housing, water, electricity, gas and other fuels</structure:Description>
+<structure:Description xml:lang="de">Wohnung, Wasser, Elektrizität, Gas und andere Brennstoffe</structure:Description>
+<structure:Description xml:lang="fr">Logement, eau, électricité, gaz et autres combustibles</structure:Description>
+</structure:Code>
+<structure:Code value="CP041">
+<structure:Description xml:lang="en">Actual rentals for housing</structure:Description>
+<structure:Description xml:lang="de">Wohnungsmieten</structure:Description>
+<structure:Description xml:lang="fr">Loyers d'habitation réels</structure:Description>
+</structure:Code>
+<structure:Code value="CP043">
+<structure:Description xml:lang="en">Maintenance and repair of the dwelling</structure:Description>
+<structure:Description xml:lang="de">Reguläre Instandhaltung und Reparatur der Wohnung</structure:Description>
+<structure:Description xml:lang="fr">Entretien et réparations courantes du logement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0431">
+<structure:Description xml:lang="en">Materials for the maintenance and repair of the dwelling</structure:Description>
+<structure:Description xml:lang="de">Erzeugnisse für die reguläre Instandhaltung und Reparatur der Wohnung</structure:Description>
+<structure:Description xml:lang="fr">Matériaux pour l'entretien et les réparations du logement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0432">
+<structure:Description xml:lang="en">Services for the maintenance and repair of the dwelling</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen für die reguläre Instandhaltung und Reparatur der Wohnung</structure:Description>
+<structure:Description xml:lang="fr">Services d'entretien et les réparations du logement</structure:Description>
+</structure:Code>
+<structure:Code value="CP044">
+<structure:Description xml:lang="en">Water supply and miscellaneous services relating to the dwelling</structure:Description>
+<structure:Description xml:lang="de">Wasserversorgung und sonstige Dienstleistungen im Zusammenhang mit der Wohnung</structure:Description>
+<structure:Description xml:lang="fr">Adduction d'eau et autres services relatifs au logement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0441">
+<structure:Description xml:lang="en">Water supply</structure:Description>
+<structure:Description xml:lang="de">Wasserversorgung</structure:Description>
+<structure:Description xml:lang="fr">Adduction d'eau</structure:Description>
+</structure:Code>
+<structure:Code value="CP0442">
+<structure:Description xml:lang="en">Refuse collection</structure:Description>
+<structure:Description xml:lang="de">Müllabfuhr</structure:Description>
+<structure:Description xml:lang="fr">Enlèvement des ordures</structure:Description>
+</structure:Code>
+<structure:Code value="CP0443">
+<structure:Description xml:lang="en">Sewerage collection</structure:Description>
+<structure:Description xml:lang="de">Abwasserbeseitigung</structure:Description>
+<structure:Description xml:lang="fr">Services d'assainissement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0444">
+<structure:Description xml:lang="en">Other services relating to the dwelling n.e.c.</structure:Description>
+<structure:Description xml:lang="de">Sonstige Dienstleistungen im Zusammenhang mit der Wohnung, a.n.g. </structure:Description>
+<structure:Description xml:lang="fr">Autres services relatifs au logement n.d.a.</structure:Description>
+</structure:Code>
+<structure:Code value="CP045">
+<structure:Description xml:lang="en">Electricity, gas and other fuels</structure:Description>
+<structure:Description xml:lang="de">Elektrizität, Gas und andere Brennstoffe</structure:Description>
+<structure:Description xml:lang="fr">Electricité, gaz et autres combustibles</structure:Description>
+</structure:Code>
+<structure:Code value="CP0451">
+<structure:Description xml:lang="en">Electricity</structure:Description>
+<structure:Description xml:lang="de">Elektrizität</structure:Description>
+<structure:Description xml:lang="fr">Electricité</structure:Description>
+</structure:Code>
+<structure:Code value="CP0452">
+<structure:Description xml:lang="en">Gas</structure:Description>
+<structure:Description xml:lang="de">Gas</structure:Description>
+<structure:Description xml:lang="fr">Gaz</structure:Description>
+</structure:Code>
+<structure:Code value="CP0453">
+<structure:Description xml:lang="en">Liquid fuels</structure:Description>
+<structure:Description xml:lang="de">Flüssige Brennstoffe</structure:Description>
+<structure:Description xml:lang="fr">Combustibles liquides</structure:Description>
+</structure:Code>
+<structure:Code value="CP0454">
+<structure:Description xml:lang="en">Solid fuels</structure:Description>
+<structure:Description xml:lang="de">Feste Brennstoffe</structure:Description>
+<structure:Description xml:lang="fr">Combustibles solides</structure:Description>
+</structure:Code>
+<structure:Code value="CP0455">
+<structure:Description xml:lang="en">Heat energy</structure:Description>
+<structure:Description xml:lang="de">Wärmeenergie</structure:Description>
+<structure:Description xml:lang="fr">Energie thermique</structure:Description>
+</structure:Code>
+<structure:Code value="CP05">
+<structure:Description xml:lang="en">Furnishings, household equipment and routine household maintenance</structure:Description>
+<structure:Description xml:lang="de">Hausrat und laufende Instandhaltung des Hauses</structure:Description>
+<structure:Description xml:lang="fr">Ameublement, équipement ménager et entretien courant de la maison</structure:Description>
+</structure:Code>
+<structure:Code value="CP051">
+<structure:Description xml:lang="en">Furniture and furnishings, carpets and other floor coverings</structure:Description>
+<structure:Description xml:lang="de">Einrichtungsgegenstände, Bodenbeläge und Reparaturen</structure:Description>
+<structure:Description xml:lang="fr">Meubles, articles d'ameublement, tapis et autres revêtements de sol et réparations</structure:Description>
+</structure:Code>
+<structure:Code value="CP0511">
+<structure:Description xml:lang="en">Furniture and furnishings</structure:Description>
+<structure:Description xml:lang="de">Möbel und andere Einrichtungsgegenstände</structure:Description>
+<structure:Description xml:lang="fr">Meubles, articles d'ameublement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0512">
+<structure:Description xml:lang="en">Carpets and other floor coverings</structure:Description>
+<structure:Description xml:lang="de">Teppiche und andere Bodenbeläge</structure:Description>
+<structure:Description xml:lang="fr">Tapis et autres revêtements de sol</structure:Description>
+</structure:Code>
+<structure:Code value="CP0513">
+<structure:Description xml:lang="en">Repair of furniture, furnishings and floor coverings</structure:Description>
+<structure:Description xml:lang="de">Reparatur von Einrichtungsgegenständen und Bodenbelägen</structure:Description>
+<structure:Description xml:lang="fr">Réparation des meubles, articles d'ameublement et revêtements de sol</structure:Description>
+</structure:Code>
+<structure:Code value="CP052">
+<structure:Description xml:lang="en">Household textiles</structure:Description>
+<structure:Description xml:lang="de">Heimtextilien</structure:Description>
+<structure:Description xml:lang="fr">Articles de ménage en textiles</structure:Description>
+</structure:Code>
+<structure:Code value="CP053">
+<structure:Description xml:lang="en">Household appliances</structure:Description>
+<structure:Description xml:lang="de">Haushaltsgeräte</structure:Description>
+<structure:Description xml:lang="fr">Appareils ménagers</structure:Description>
+</structure:Code>
+<structure:Code value="CP0531_0532">
+<structure:Description xml:lang="en">Major household appliances whether electric or not and small electric household appliances</structure:Description>
+<structure:Description xml:lang="de">Elektrische und nichtelektrische Haushalts-Großgeräte sowie elektrische Haushalts-Kleingeräte</structure:Description>
+<structure:Description xml:lang="fr">Gros appareils ménagers électriques ou non et petits appareils électroménagers</structure:Description>
+</structure:Code>
+<structure:Code value="CP0533">
+<structure:Description xml:lang="en">Repair of household appliances</structure:Description>
+<structure:Description xml:lang="de">Reparatur von Haushaltsgeräten</structure:Description>
+<structure:Description xml:lang="fr">Réparation des appareils ménagers</structure:Description>
+</structure:Code>
+<structure:Code value="CP054">
+<structure:Description xml:lang="en">Glassware, tableware and household utensils</structure:Description>
+<structure:Description xml:lang="de">Glaswaren, Geschirr und andere Gebrauchsgüter für die Haushaltsführung</structure:Description>
+<structure:Description xml:lang="fr">Verrerie, vaisselle et ustensiles de ménage</structure:Description>
+</structure:Code>
+<structure:Code value="CP055">
+<structure:Description xml:lang="en">Tools and equipment for house and garden</structure:Description>
+<structure:Description xml:lang="de">Werkzeuge und andere Gebrauchsgüter für Haus und Garten</structure:Description>
+<structure:Description xml:lang="fr">Outillage pour la maison et le jardin</structure:Description>
+</structure:Code>
+<structure:Code value="CP056">
+<structure:Description xml:lang="en">Goods and services for routine household maintenance</structure:Description>
+<structure:Description xml:lang="de">Waren und Dienstleistungen für die laufende Haushaltsführung</structure:Description>
+<structure:Description xml:lang="fr">Biens et services pour l'entretien courant de l'habitation</structure:Description>
+</structure:Code>
+<structure:Code value="CP0561">
+<structure:Description xml:lang="en">Non-durable household goods</structure:Description>
+<structure:Description xml:lang="de">Kurzlebige Haushaltswaren</structure:Description>
+<structure:Description xml:lang="fr">Articles de ménage non durables</structure:Description>
+</structure:Code>
+<structure:Code value="CP0562">
+<structure:Description xml:lang="en">Domestic services and household services</structure:Description>
+<structure:Description xml:lang="de">Leistungen von Hauspersonal, Fensterputzern, Desinfektoren und Kammerjägern; Miete von Hausrat</structure:Description>
+<structure:Description xml:lang="fr">Services domestiques et autres services pour l'habitation</structure:Description>
+</structure:Code>
+<structure:Code value="CP06">
+<structure:Description xml:lang="en">Health</structure:Description>
+<structure:Description xml:lang="de">Gesundheit</structure:Description>
+<structure:Description xml:lang="fr">Santé</structure:Description>
+</structure:Code>
+<structure:Code value="CP061">
+<structure:Description xml:lang="en">Medical products, appliances and equipment</structure:Description>
+<structure:Description xml:lang="de">Medizinische Erzeugnisse und Geräte</structure:Description>
+<structure:Description xml:lang="fr">Produits, appareils et équipement médicaux</structure:Description>
+</structure:Code>
+<structure:Code value="CP0611">
+<structure:Description xml:lang="en">Pharmaceutical products</structure:Description>
+<structure:Description xml:lang="de">Pharmazeutische Erzeugnisse</structure:Description>
+<structure:Description xml:lang="fr">Produits pharmaceutiques</structure:Description>
+</structure:Code>
+<structure:Code value="CP0612_0613">
+<structure:Description xml:lang="en">Other medical products, therapeutic appliances and equipment</structure:Description>
+<structure:Description xml:lang="de">Sonstige medizinische Erzeugnisse, therapeutische Geräte und Ausstattung</structure:Description>
+<structure:Description xml:lang="fr">Autres produits médicaux, produits et appareils thérapeutiques</structure:Description>
+</structure:Code>
+<structure:Code value="CP062">
+<structure:Description xml:lang="en">Out-patient services</structure:Description>
+<structure:Description xml:lang="de">Ambulante Dienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services de consultation externe</structure:Description>
+</structure:Code>
+<structure:Code value="CP0621_0623">
+<structure:Description xml:lang="en">Medical services and paramedical services</structure:Description>
+<structure:Description xml:lang="de">Medizinische Dienstleistungen und paramedizinische Dienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services médicaux et paramédicaux</structure:Description>
+</structure:Code>
+<structure:Code value="CP0622">
+<structure:Description xml:lang="en">Dental services</structure:Description>
+<structure:Description xml:lang="de">Zahnmedizinische Dienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services dentaires</structure:Description>
+</structure:Code>
+<structure:Code value="CP063">
+<structure:Description xml:lang="en">Hospital services</structure:Description>
+<structure:Description xml:lang="de">Krankenhausdienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services hospitaliers</structure:Description>
+</structure:Code>
+<structure:Code value="CP07">
+<structure:Description xml:lang="en">Transport</structure:Description>
+<structure:Description xml:lang="de">Verkehr</structure:Description>
+<structure:Description xml:lang="fr">Transports</structure:Description>
+</structure:Code>
+<structure:Code value="CP071">
+<structure:Description xml:lang="en">Purchase of vehicles</structure:Description>
+<structure:Description xml:lang="de">Kauf von Fahrzeugen</structure:Description>
+<structure:Description xml:lang="fr">Achats de véhicules</structure:Description>
+</structure:Code>
+<structure:Code value="CP0711">
+<structure:Description xml:lang="en">Motor cars</structure:Description>
+<structure:Description xml:lang="de">Neue und gebrauchte Kraftfahrzeuge</structure:Description>
+<structure:Description xml:lang="fr">Automobiles neuves et d'occasion</structure:Description>
+</structure:Code>
+<structure:Code value="CP0712-0714">
+<structure:Description xml:lang="en">Motor cycles, bicycles and animal drawn vehicles</structure:Description>
+<structure:Description xml:lang="de">Krafträder, Fahrräder und Gespannfahrzeuge</structure:Description>
+<structure:Description xml:lang="fr">Motocycles, cycles et véhicules à traction animale</structure:Description>
+</structure:Code>
+<structure:Code value="CP072">
+<structure:Description xml:lang="en">Operation of personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Betrieb von privaten Verkehrsmitteln</structure:Description>
+<structure:Description xml:lang="fr">Utilisation des véhicules personnels</structure:Description>
+</structure:Code>
+<structure:Code value="CP0721">
+<structure:Description xml:lang="en">Spare parts and accessories for personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Ersatzteile und Zubehör für private Verkehrsmittel</structure:Description>
+<structure:Description xml:lang="fr">Pièces détachées et accessoires pour véhicules personnels</structure:Description>
+</structure:Code>
+<structure:Code value="CP0722">
+<structure:Description xml:lang="en">Fuels and lubricants for personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Kraft- und Schmierstoffe</structure:Description>
+<structure:Description xml:lang="fr">Carburants et lubrifiants</structure:Description>
+</structure:Code>
+<structure:Code value="CP0723">
+<structure:Description xml:lang="en">Maintenance and repair of personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Instandhaltung und Reparatur</structure:Description>
+<structure:Description xml:lang="fr">Entretien et réparations</structure:Description>
+</structure:Code>
+<structure:Code value="CP0724">
+<structure:Description xml:lang="en">Other services in respect of personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Sonstige Dienstleistungen an privaten Verkehrsmittel</structure:Description>
+<structure:Description xml:lang="fr">Autres services relatifs aux véhicules personnels</structure:Description>
+</structure:Code>
+<structure:Code value="CP073">
+<structure:Description xml:lang="en">Transport services</structure:Description>
+<structure:Description xml:lang="de">Verkehrsleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services de transport</structure:Description>
+</structure:Code>
+<structure:Code value="CP0731">
+<structure:Description xml:lang="en">Passenger transport by railway</structure:Description>
+<structure:Description xml:lang="de">Schienenpersonenverkehr</structure:Description>
+<structure:Description xml:lang="fr">Transport de voyageurs par chemin de fer</structure:Description>
+</structure:Code>
+<structure:Code value="CP0732">
+<structure:Description xml:lang="en">Passenger transport by road</structure:Description>
+<structure:Description xml:lang="de">Straßenpersonenverkehr</structure:Description>
+<structure:Description xml:lang="fr">Transport de voyageurs par route</structure:Description>
+</structure:Code>
+<structure:Code value="CP0733">
+<structure:Description xml:lang="en">Passenger transport by air</structure:Description>
+<structure:Description xml:lang="de">Luftpersonenverkehr</structure:Description>
+<structure:Description xml:lang="fr">Transport de voyageurs par air</structure:Description>
+</structure:Code>
+<structure:Code value="CP0734">
+<structure:Description xml:lang="en">Passenger transport by sea and inland waterway</structure:Description>
+<structure:Description xml:lang="de">Personenverkehr in See- und Binnenschiffahrt</structure:Description>
+<structure:Description xml:lang="fr">Transport de voyageurs par mer et voies navigables intérieures</structure:Description>
+</structure:Code>
+<structure:Code value="CP0735">
+<structure:Description xml:lang="en">Combined passenger transport</structure:Description>
+<structure:Description xml:lang="de">Kombinierter Personenverkehr</structure:Description>
+<structure:Description xml:lang="fr">Transport de voyageurs combiné</structure:Description>
+</structure:Code>
+<structure:Code value="CP0736">
+<structure:Description xml:lang="en">Other purchased transport services</structure:Description>
+<structure:Description xml:lang="de">Sonstige gekaufte Verkehrsleistungen</structure:Description>
+<structure:Description xml:lang="fr">Autres achats de services de transport</structure:Description>
+</structure:Code>
+<structure:Code value="CP08">
+<structure:Description xml:lang="en">Communications</structure:Description>
+<structure:Description xml:lang="de">Nachrichtenübermittlung</structure:Description>
+<structure:Description xml:lang="fr">Communications</structure:Description>
+</structure:Code>
+<structure:Code value="CP081">
+<structure:Description xml:lang="en">Postal services</structure:Description>
+<structure:Description xml:lang="de">Postdienste</structure:Description>
+<structure:Description xml:lang="fr">Services postaux</structure:Description>
+</structure:Code>
+<structure:Code value="CP082_083">
+<structure:Description xml:lang="en">Telephone and telefax equipment and services</structure:Description>
+<structure:Description xml:lang="de">Telefonapparate und Telefaxgeräte und Dienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Equipements de téléphone et de télécopie et services</structure:Description>
+</structure:Code>
+<structure:Code value="CP082">
+<structure:Description xml:lang="en">Telephone and telefax equipment</structure:Description>
+<structure:Description xml:lang="de">Telefonapparate und Telefaxgeräte</structure:Description>
+<structure:Description xml:lang="fr">Equipements de téléphone et de télécopie</structure:Description>
+</structure:Code>
+<structure:Code value="CP083">
+<structure:Description xml:lang="en">Telephone and telefax services</structure:Description>
+<structure:Description xml:lang="de">Telefon- und Telefaxdienste</structure:Description>
+<structure:Description xml:lang="fr">Services de téléphone et de télécopie</structure:Description>
+</structure:Code>
+<structure:Code value="CP09">
+<structure:Description xml:lang="en">Recreation and culture</structure:Description>
+<structure:Description xml:lang="de">Freizeit und Kultur</structure:Description>
+<structure:Description xml:lang="fr">Loisirs et culture</structure:Description>
+</structure:Code>
+<structure:Code value="CP091">
+<structure:Description xml:lang="en">Audio-visual, photographic and information processing equipment</structure:Description>
+<structure:Description xml:lang="de">Geräte und Zubehör einschließlich Reparatur</structure:Description>
+<structure:Description xml:lang="fr">Appareils et accessoires, y compris réparations</structure:Description>
+</structure:Code>
+<structure:Code value="CP0911">
+<structure:Description xml:lang="en">Equipment for the reception, recording and reproduction of sound and picture</structure:Description>
+<structure:Description xml:lang="de">Empfangs-, Aufzeichnungs- und Wiedergabegeräte für Ton und Bild</structure:Description>
+<structure:Description xml:lang="fr">Appareils de réception, d'enregistrement et de reproduction du son et de l'image</structure:Description>
+</structure:Code>
+<structure:Code value="CP0912">
+<structure:Description xml:lang="en">Photographic and cinematographic equipment and optical instruments</structure:Description>
+<structure:Description xml:lang="de">Foto-, Kino- und optische Geräte</structure:Description>
+<structure:Description xml:lang="fr">Equipement photographique et cinématographique, instruments d'optique</structure:Description>
+</structure:Code>
+<structure:Code value="CP0913">
+<structure:Description xml:lang="en">Information processing equipment</structure:Description>
+<structure:Description xml:lang="de">Datenverarbeitungsgeräte</structure:Description>
+<structure:Description xml:lang="fr">Matériel de traitement de l'information</structure:Description>
+</structure:Code>
+<structure:Code value="CP0914">
+<structure:Description xml:lang="en">Recording media</structure:Description>
+<structure:Description xml:lang="de">Aufzeichnungsmedien</structure:Description>
+<structure:Description xml:lang="fr">Supports d'enregistrement</structure:Description>
+</structure:Code>
+<structure:Code value="CP0915">
+<structure:Description xml:lang="en">Repair of audio-visual, photographic and information processing equipment</structure:Description>
+<structure:Description xml:lang="de">Reparatur von audiovisuellen, fotografischen und Datenverarbeitungsgeräten</structure:Description>
+<structure:Description xml:lang="fr">Réparation d'équipement audio-visuels, photographiques et de traitement de l'information</structure:Description>
+</structure:Code>
+<structure:Code value="CP092">
+<structure:Description xml:lang="en">Other major durables for recreation and culture</structure:Description>
+<structure:Description xml:lang="de">Sonstige wesentliche Gebrauchsgüter für Freizeit und Kultur</structure:Description>
+<structure:Description xml:lang="fr">Autres biens durables importants pour les loisirs et la culture</structure:Description>
+</structure:Code>
+<structure:Code value="CP0921_0922">
+<structure:Description xml:lang="en">Major durables for indoor and outdoor recreation including musical instruments</structure:Description>
+<structure:Description xml:lang="de">Wesentliche Gebrauchsgüter für die Freizeit einschließlich Musikinstrumenten</structure:Description>
+<structure:Description xml:lang="fr">Biens durables pour les loisirs d'intérieur et d'extérieur, y compris les instruments de musique</structure:Description>
+</structure:Code>
+<structure:Code value="CP0923">
+<structure:Description xml:lang="en">Maintenance and repair of other major durables for recreation and culture</structure:Description>
+<structure:Description xml:lang="de">Instandhaltung und Reparatur von sonstigen wesentlichen Gebrauchsgütern für Freizeit und Kultur</structure:Description>
+<structure:Description xml:lang="fr">Réparation des autres biens durables importants du domaine des loisirs et de la culture</structure:Description>
+</structure:Code>
+<structure:Code value="CP093">
+<structure:Description xml:lang="en">Other recreational items and equipment, gardens and pets</structure:Description>
+<structure:Description xml:lang="de">Sonstige Freizeitartikel und -geräte, Gartenartikel und Heimtiere</structure:Description>
+<structure:Description xml:lang="fr">Autres articles et équipement de loisirs, jardins et animaux d'agrément</structure:Description>
+</structure:Code>
+<structure:Code value="CP0931">
+<structure:Description xml:lang="en">Games, toys and hobbies</structure:Description>
+<structure:Description xml:lang="de">Spiel- und Hobbywaren</structure:Description>
+<structure:Description xml:lang="fr">Jeux, jouets et passe-temps</structure:Description>
+</structure:Code>
+<structure:Code value="CP0932">
+<structure:Description xml:lang="en">Equipment for sport, camping and open-air recreation</structure:Description>
+<structure:Description xml:lang="de">Sportgeräte und Ausrüstungen für Camping und Erholung im Freien</structure:Description>
+<structure:Description xml:lang="fr">Equipements de sport, de camping et de loisirs en plein air</structure:Description>
+</structure:Code>
+<structure:Code value="CP0933">
+<structure:Description xml:lang="en">Gardens, plants and flowers</structure:Description>
+<structure:Description xml:lang="de">Pflanzen</structure:Description>
+<structure:Description xml:lang="fr">Jardins, plantes et fleurs</structure:Description>
+</structure:Code>
+<structure:Code value="CP0934_0935">
+<structure:Description xml:lang="en">Pets and related products; veterinary and other services for pets</structure:Description>
+<structure:Description xml:lang="de">Heimtiere und Heimtierartikel sowie Veterinär- und sonstige Dienstleistungen für Heimtiere</structure:Description>
+<structure:Description xml:lang="fr">Animaux de compagnie et produits liés, y compris les services vétérinaires et autres services pour les animaux d'agrément</structure:Description>
+</structure:Code>
+<structure:Code value="CP094">
+<structure:Description xml:lang="en">Recreational and cultural services</structure:Description>
+<structure:Description xml:lang="de">Freizeit- und Kulturdienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services récréatifs et culturels</structure:Description>
+</structure:Code>
+<structure:Code value="CP0941">
+<structure:Description xml:lang="en">Recreational and sporting services</structure:Description>
+<structure:Description xml:lang="de">Freizeit- und Sportdienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services sportifs et récréatifs</structure:Description>
+</structure:Code>
+<structure:Code value="CP0942">
+<structure:Description xml:lang="en">Cultural services</structure:Description>
+<structure:Description xml:lang="de">Kulturdienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services culturels</structure:Description>
+</structure:Code>
+<structure:Code value="CP095">
+<structure:Description xml:lang="en">Newspapers, books and stationery</structure:Description>
+<structure:Description xml:lang="de">Zeitungen, Bücher und Schreibwaren</structure:Description>
+<structure:Description xml:lang="fr">Presse, librairie et papeterie</structure:Description>
+</structure:Code>
+<structure:Code value="CP0951">
+<structure:Description xml:lang="en">Books</structure:Description>
+<structure:Description xml:lang="de">Bücher</structure:Description>
+<structure:Description xml:lang="fr">Livres</structure:Description>
+</structure:Code>
+<structure:Code value="CP0952">
+<structure:Description xml:lang="en">Newspapers and periodicals</structure:Description>
+<structure:Description xml:lang="de">Zeitungen und Zeitschriften</structure:Description>
+<structure:Description xml:lang="fr">Journaux et périodiques</structure:Description>
+</structure:Code>
+<structure:Code value="CP0953_0954">
+<structure:Description xml:lang="en">Miscellaneous printed matter; stationery and drawing materials</structure:Description>
+<structure:Description xml:lang="de">Sonstige Druckerzeugnisse sowie Schreibwaren und Zeichenmaterial</structure:Description>
+<structure:Description xml:lang="fr">Imprimés divers et articles de papeterie et de dessin</structure:Description>
+</structure:Code>
+<structure:Code value="CP096">
+<structure:Description xml:lang="en">Package holidays</structure:Description>
+<structure:Description xml:lang="de">Pauschalreisen</structure:Description>
+<structure:Description xml:lang="fr">Voyages à forfait</structure:Description>
+</structure:Code>
+<structure:Code value="CP10">
+<structure:Description xml:lang="en">Education</structure:Description>
+<structure:Description xml:lang="de">Bildungswesen</structure:Description>
+<structure:Description xml:lang="fr">Enseignement</structure:Description>
+</structure:Code>
+<structure:Code value="CP11">
+<structure:Description xml:lang="en">Restaurants and hotels</structure:Description>
+<structure:Description xml:lang="de">Restaurants und Hotels</structure:Description>
+<structure:Description xml:lang="fr">Restaurants et hôtels</structure:Description>
+</structure:Code>
+<structure:Code value="CP111">
+<structure:Description xml:lang="en">Catering services</structure:Description>
+<structure:Description xml:lang="de">Catering-Dienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services de traiteur</structure:Description>
+</structure:Code>
+<structure:Code value="CP1111">
+<structure:Description xml:lang="en">Restaurants, cafés and the like</structure:Description>
+<structure:Description xml:lang="de">Restaurants, Cafés und dergleichen</structure:Description>
+<structure:Description xml:lang="fr">Restaurants, cafés et établissements similaires</structure:Description>
+</structure:Code>
+<structure:Code value="CP1112">
+<structure:Description xml:lang="en">Canteens</structure:Description>
+<structure:Description xml:lang="de">Kantinen</structure:Description>
+<structure:Description xml:lang="fr">Cantines</structure:Description>
+</structure:Code>
+<structure:Code value="CP112">
+<structure:Description xml:lang="en">Accommodation services</structure:Description>
+<structure:Description xml:lang="de">Beherbergungsleistungen</structure:Description>
+<structure:Description xml:lang="fr">Services d'hébergement</structure:Description>
+</structure:Code>
+<structure:Code value="CP12">
+<structure:Description xml:lang="en">Miscellaneous goods and services</structure:Description>
+<structure:Description xml:lang="de">Verschiedene Waren und Dienstleistungen</structure:Description>
+<structure:Description xml:lang="fr">Autres biens et services</structure:Description>
+</structure:Code>
+<structure:Code value="CP121">
+<structure:Description xml:lang="en">Personal care</structure:Description>
+<structure:Description xml:lang="de">Körperpflege</structure:Description>
+<structure:Description xml:lang="fr">Soins personnels</structure:Description>
+</structure:Code>
+<structure:Code value="CP1211">
+<structure:Description xml:lang="en">Hairdressing salons and personal grooming establishments</structure:Description>
+<structure:Description xml:lang="de">Firseursalons und Kosmetikstudios </structure:Description>
+<structure:Description xml:lang="fr">Salons de coiffure et esthétique corporelle</structure:Description>
+</structure:Code>
+<structure:Code value="CP1212_1213">
+<structure:Description xml:lang="en">Electrical appliances for personal care; other appliances, articles and products for personal care </structure:Description>
+<structure:Description xml:lang="de">Elektrische Geräte für die Körperpflege; sonstige Geräte, Artikel und Erzeugnisse für die Körperpflege </structure:Description>
+<structure:Description xml:lang="fr">Appareils électriques pour les soins personnels et autres appareils, articles et produits pour les soins personnels </structure:Description>
+</structure:Code>
+<structure:Code value="CP123">
+<structure:Description xml:lang="en">Personal effects n.e.c.</structure:Description>
+<structure:Description xml:lang="de">Persönliche Gebrauchsgüter a.n.g.</structure:Description>
+<structure:Description xml:lang="fr">Effets personnels n.d.a.</structure:Description>
+</structure:Code>
+<structure:Code value="CP1231">
+<structure:Description xml:lang="en">Jewellery, clocks and watches</structure:Description>
+<structure:Description xml:lang="de">Schmuck, Uhren und Armbanduhren </structure:Description>
+<structure:Description xml:lang="fr">Bijoux, horloges et montres </structure:Description>
+</structure:Code>
+<structure:Code value="CP1232">
+<structure:Description xml:lang="en">Other personal effects</structure:Description>
+<structure:Description xml:lang="de">Sonstige persönliche Gebrauchsgüter</structure:Description>
+<structure:Description xml:lang="fr">Autres effets personnels</structure:Description>
+</structure:Code>
+<structure:Code value="CP124">
+<structure:Description xml:lang="en">Social protection</structure:Description>
+<structure:Description xml:lang="de">Sozialschutz</structure:Description>
+<structure:Description xml:lang="fr">Protection sociale</structure:Description>
+</structure:Code>
+<structure:Code value="CP125">
+<structure:Description xml:lang="en">Insurance</structure:Description>
+<structure:Description xml:lang="de">Versicherungen</structure:Description>
+<structure:Description xml:lang="fr">Assurances</structure:Description>
+</structure:Code>
+<structure:Code value="CP1252">
+<structure:Description xml:lang="en">Insurance connected with the dwelling</structure:Description>
+<structure:Description xml:lang="de">Versicherungen im Zusammenhang mit der Wohnung</structure:Description>
+<structure:Description xml:lang="fr">Assurances liées au logement</structure:Description>
+</structure:Code>
+<structure:Code value="CP1253">
+<structure:Description xml:lang="en">Insurance connected with health</structure:Description>
+<structure:Description xml:lang="de">Versicherungen im Zusammenhang mit dem Gesundheit</structure:Description>
+<structure:Description xml:lang="fr">Assurances liées à la santé</structure:Description>
+</structure:Code>
+<structure:Code value="CP1254">
+<structure:Description xml:lang="en">Insurance connected with transport</structure:Description>
+<structure:Description xml:lang="de">Versicherungen im Zusammenhang mit dem Verkehr</structure:Description>
+<structure:Description xml:lang="fr">Assurances liées au transport</structure:Description>
+</structure:Code>
+<structure:Code value="CP1255">
+<structure:Description xml:lang="en">Other insurance</structure:Description>
+<structure:Description xml:lang="de">Sonstige Versicherungen</structure:Description>
+<structure:Description xml:lang="fr">Autres assurances</structure:Description>
+</structure:Code>
+<structure:Code value="CP126">
+<structure:Description xml:lang="en">Financial services n.e.c.</structure:Description>
+<structure:Description xml:lang="de">Finanzdienstleistungen, a.n.g.</structure:Description>
+<structure:Description xml:lang="fr">Services financiers n.d.a.</structure:Description>
+</structure:Code>
+<structure:Code value="CP127">
+<structure:Description xml:lang="en">Other services n.e.c.</structure:Description>
+<structure:Description xml:lang="de">Sonstige Dienstleistungen a.n.g</structure:Description>
+<structure:Description xml:lang="fr">Autres services n.d.a.</structure:Description>
+</structure:Code>
+<structure:Code value="GD">
+<structure:Description xml:lang="en">Goods (overall index excluding services)</structure:Description>
+<structure:Description xml:lang="de">Waren (Gesamtindex ohne Dienstleistungen)</structure:Description>
+<structure:Description xml:lang="fr">Biens (indice global excluant les services)</structure:Description>
+</structure:Code>
+<structure:Code value="FOOD">
+<structure:Description xml:lang="en">Food including alcohol and tobacco</structure:Description>
+<structure:Description xml:lang="de">Lebensmittel einschließlich Alkohol und Tabak</structure:Description>
+<structure:Description xml:lang="fr">Aliments incluant l'alcool et le tabac</structure:Description>
+</structure:Code>
+<structure:Code value="FOOD_P">
+<structure:Description xml:lang="en">Processed food including alcohol and tobacco</structure:Description>
+<structure:Description xml:lang="de">Bearbeitete Lebensmittel einschließlich Alkohol und Tabak</structure:Description>
+<structure:Description xml:lang="fr">Aliments transformés incluant l'alcool et le tabac</structure:Description>
+</structure:Code>
+<structure:Code value="FOOD_NP">
+<structure:Description xml:lang="en">Unprocessed food</structure:Description>
+<structure:Description xml:lang="de">Unbearbeitete Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Aliments non transformés</structure:Description>
+</structure:Code>
+<structure:Code value="FOOD_S">
+<structure:Description xml:lang="en">Seasonal food</structure:Description>
+<structure:Description xml:lang="de">Saisonale Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Aliments saisonniers</structure:Description>
+</structure:Code>
+<structure:Code value="IGD">
+<structure:Description xml:lang="en">Industrial goods</structure:Description>
+<structure:Description xml:lang="de">Industrielle Güter</structure:Description>
+<structure:Description xml:lang="fr">Biens industriels</structure:Description>
+</structure:Code>
+<structure:Code value="IGD_NNRG">
+<structure:Description xml:lang="en">Non-energy industrial goods</structure:Description>
+<structure:Description xml:lang="de">Industrielle nichtenergetische Güter</structure:Description>
+<structure:Description xml:lang="fr">Biens industriels non-énergétiques</structure:Description>
+</structure:Code>
+<structure:Code value="IGD_NNRG_D">
+<structure:Description xml:lang="en">Non-energy industrial goods, durables only</structure:Description>
+<structure:Description xml:lang="de">Industrielle nichtenergetische Güter, nur Gebrauchsgüter</structure:Description>
+<structure:Description xml:lang="fr">Biens industriels non-énergétiques, durables uniquement</structure:Description>
+</structure:Code>
+<structure:Code value="IGD_NNRG_SD">
+<structure:Description xml:lang="en">Non-energy industrial goods, semi-durables only</structure:Description>
+<structure:Description xml:lang="de">Industrielle nichtenergetische Güter, nur Halbgebrauchsgüter</structure:Description>
+<structure:Description xml:lang="fr">Biens industriels non-énergétiques, semi-durables uniquement</structure:Description>
+</structure:Code>
+<structure:Code value="IGD_NNRG_ND">
+<structure:Description xml:lang="en">Non-energy industrial goods, non-durables only</structure:Description>
+<structure:Description xml:lang="de">Industrielle nichtenergetische Güter, nur Verbrauchsgüter</structure:Description>
+<structure:Description xml:lang="fr">Biens industriels non-énergétiques, non-durables uniquement</structure:Description>
+</structure:Code>
+<structure:Code value="NRG">
+<structure:Description xml:lang="en">Energy</structure:Description>
+<structure:Description xml:lang="de">Energie</structure:Description>
+<structure:Description xml:lang="fr">Energie</structure:Description>
+</structure:Code>
+<structure:Code value="ELC_GAS">
+<structure:Description xml:lang="en">Electricity, gas, solid fuels and heat energy</structure:Description>
+<structure:Description xml:lang="de">Elektrizität, Gas, feste Brennstoffe und Wärmeenergie</structure:Description>
+<structure:Description xml:lang="fr">Electricité, gaz, combustibles solides et énergie thermique</structure:Description>
+</structure:Code>
+<structure:Code value="FUEL">
+<structure:Description xml:lang="en">Liquid fuels and fuels and lubricants for personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Flüssige Brennstoffe, Kraft- und Schmierstoffe für private Verkehrsmittel</structure:Description>
+<structure:Description xml:lang="fr">Combustibles liquides et carburants et lubrifiants pour les véhicules personnels</structure:Description>
+</structure:Code>
+<structure:Code value="SERV">
+<structure:Description xml:lang="en">Services (overall index excluding goods)</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen (Gesamtindex ohne Waren)</structure:Description>
+<structure:Description xml:lang="fr">Services (indice global excluant les biens) </structure:Description>
+</structure:Code>
+<structure:Code value="SERV_COM">
+<structure:Description xml:lang="en">Services related to communication</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen im Zusammenhang mit Nachrichtenübermittlung</structure:Description>
+<structure:Description xml:lang="fr">Services relatifs à la communication</structure:Description>
+</structure:Code>
+<structure:Code value="SERV_HOUS">
+<structure:Description xml:lang="en">Services related to housing</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen im Zusammenhang mit der Wohnung</structure:Description>
+<structure:Description xml:lang="fr">Services relatifs au logement</structure:Description>
+</structure:Code>
+<structure:Code value="SERV_MSC">
+<structure:Description xml:lang="en">Services - miscellaneous</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen - Verschiedenes</structure:Description>
+<structure:Description xml:lang="fr">Services - divers</structure:Description>
+</structure:Code>
+<structure:Code value="SERV_REC">
+<structure:Description xml:lang="en">Services related to recreation, including repairs and personal care</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen im Zusammenhang mit Freizeit inklusive Reparaturen und Körperpflege</structure:Description>
+<structure:Description xml:lang="fr">Services relatifs aux loisirs, incluant les réparations et les soins personnels)</structure:Description>
+</structure:Code>
+<structure:Code value="SERV_REC_X_HOA">
+<structure:Description xml:lang="en">Services related to recreation and personal care, excluding package holidays and accommodation</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen im Zusammenhang mit Freizeit inklusive Reparaturen und Körperpflege, aber ohne Pauschalreisen und Beherbergung</structure:Description>
+<structure:Description xml:lang="fr">Services relatifs aux loisirs et soins personnels,  excluant les vacances à forfait et l'hébergement</structure:Description>
+</structure:Code>
+<structure:Code value="SERV_REC_HOA">
+<structure:Description xml:lang="en">Services related to package holidays and accommodation</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen im Zusammenhang mit Pauschalreisen und Beherbergung</structure:Description>
+<structure:Description xml:lang="fr">Services relatifs aux vacances à forfait et hébergement</structure:Description>
+</structure:Code>
+<structure:Code value="SERV_TRA">
+<structure:Description xml:lang="en">Services related to transport</structure:Description>
+<structure:Description xml:lang="de">Dienstleistungen im Zusammenhang mit Verkehr</structure:Description>
+<structure:Description xml:lang="fr">Services relatifs aux transports</structure:Description>
+</structure:Code>
+<structure:Code value="NRG_FOOD_NP">
+<structure:Description xml:lang="en">Energy and unprocessed food</structure:Description>
+<structure:Description xml:lang="de">Energie und unbearbeitete Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Energie et aliments non transformés</structure:Description>
+</structure:Code>
+<structure:Code value="NRG_FOOD_S">
+<structure:Description xml:lang="en">Energy and seasonal food</structure:Description>
+<structure:Description xml:lang="de">Energie und saisonale Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Energie et aliments saisonniers</structure:Description>
+</structure:Code>
+<structure:Code value="EDUC_HLTH_SPR">
+<structure:Description xml:lang="en">Education, health and social protection</structure:Description>
+<structure:Description xml:lang="de">Erziehung und Unterricht, Gesundheitspflege und Sozialschutz</structure:Description>
+<structure:Description xml:lang="fr">Enseignement, santé et protection sociale</structure:Description>
+</structure:Code>
+<structure:Code value="FROOPP">
+<structure:Description xml:lang="en">Frequent out-of-pocket purchases</structure:Description>
+<structure:Description xml:lang="de">Häufige Direktkäufe</structure:Description>
+<structure:Description xml:lang="fr">Achats directs fréquents</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_FOOD_S">
+<structure:Description xml:lang="en">Overall index excluding seasonal food</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne saisonale Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant les aliments saisonniers</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_ALC_TBC">
+<structure:Description xml:lang="en">Overall index excluding alcohol and tobacco</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Alkohol und Tabak</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant l'alcool et le tabac</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_TBC">
+<structure:Description xml:lang="en">Overall index excluding tobacco</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Tabak</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant le tabac</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_NRG">
+<structure:Description xml:lang="en">Overall index excluding energy</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Energie</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant l'énergie</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_NRG_FOOD">
+<structure:Description xml:lang="en">Overall index excluding energy, food, alcohol and tobacco</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Energie, Lebensmittel, Alkohol und Tabak</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant l'énergie, les aliments, l'alcool et le tabac</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_NRG_FOOD_NP">
+<structure:Description xml:lang="en">Overall index excluding energy and unprocessed food</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Energie und unbearbeitete Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant l'énergie et les aliments non transformés</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_NRG_FOOD_S">
+<structure:Description xml:lang="en">Overall index excluding energy and seasonal food</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Energie und saisonale Lebensmittel</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant l'énergie et les aliments saisonniers</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_FUEL">
+<structure:Description xml:lang="en">Overall index excluding liquid fuels and lubricants for personal transport equipment</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne flüssige Brennstoffe, Kraft- und Schmierstoffe für private Verkehrsmittel</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant les combustibles liquides et lubrifiants pour les véhicules personnels</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_HOUS">
+<structure:Description xml:lang="en">Overall index excluding housing, water, electricity, gas and other fuels</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Wohnung, Wasser, Elektrizität, Gas und sonstige Brennstoffe</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant le logement, l'eau, l'électricité, le gaz et autres combustibles</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_EDUC_HLTH_SPR">
+<structure:Description xml:lang="en">Overall index excluding Education, health and social protection</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Erziehung und Unterricht, Gesundheitspflege und Sozialschutz</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant l'enseignement, la santé et la protection sociale</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_FROOPP">
+<structure:Description xml:lang="en">Overall index excluding frequent out-of-pocket purchases</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne Häufige Direktkäufe</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant les achats directs fréquents</structure:Description>
+</structure:Code>
+<structure:Code value="AP">
+<structure:Description xml:lang="en">Administered prices</structure:Description>
+<structure:Description xml:lang="de">Administrierte Preise</structure:Description>
+<structure:Description xml:lang="fr">Prix administrés</structure:Description>
+</structure:Code>
+<structure:Code value="APF">
+<structure:Description xml:lang="en">Fully administered prices</structure:Description>
+<structure:Description xml:lang="de">Direkt administrierte Preise</structure:Description>
+<structure:Description xml:lang="fr">Prix administrés directs</structure:Description>
+</structure:Code>
+<structure:Code value="APM">
+<structure:Description xml:lang="en">Mainly administered prices</structure:Description>
+<structure:Description xml:lang="de">Teiladministrierte Preise</structure:Description>
+<structure:Description xml:lang="fr">Prix essentiellement administrés</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_AP">
+<structure:Description xml:lang="en">Overall index excluding administered prices</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne administrierte Preise</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant les prix administrés</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_APF">
+<structure:Description xml:lang="en">Overall index excluding fully administered prices</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne direkt administrierte Preise</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant les prix administrés directs</structure:Description>
+</structure:Code>
+<structure:Code value="TOT_X_APM">
+<structure:Description xml:lang="en">Overall index excluding mainly administered prices</structure:Description>
+<structure:Description xml:lang="de">Gesamtindex ohne teiladministrierte Preise</structure:Description>
+<structure:Description xml:lang="fr">Indice global excluant les prix essentiellement administrés</structure:Description>
+</structure:Code>
+</structure:CodeList>
+<structure:CodeList id="CL_GEO" agencyID="EUROSTAT" isFinal="true">
+<structure:Name xml:lang="en">Geopolitical entity (reporting)</structure:Name>
+<structure:Name xml:lang="de">Geopolitische Meldeeinheit</structure:Name>
+<structure:Name xml:lang="fr">Entité géopolitique (déclarante)</structure:Name>
+<structure:Code value="EU">
+<structure:Description xml:lang="en">European Union (EU6-1972, EU9-1980, EU10-1985, EU12-1994, EU15-2004, EU25-2006, EU27-2013, EU28)</structure:Description>
+<structure:Description xml:lang="de">Europäische Union (EU6-1972, EU9-1980, EU10-1985, EU12-1994, EU15-2004, EU25-2006, EU27-2013, EU28)</structure:Description>
+<structure:Description xml:lang="fr">Union européenne (EU6-1972, EU9-1980, EU10-1985, EU12-1994, EU15-2004, EU25-2006, EU27-2013, EU28)</structure:Description>
+</structure:Code>
+<structure:Code value="EU28">
+<structure:Description xml:lang="en">European Union (28 countries)</structure:Description>
+<structure:Description xml:lang="de">Europäische Union (28 Länder)</structure:Description>
+<structure:Description xml:lang="fr">Union européenne (28 pays)</structure:Description>
+</structure:Code>
+<structure:Code value="EU27">
+<structure:Description xml:lang="en">European Union (27 countries)</structure:Description>
+<structure:Description xml:lang="de">Europäische Union (27 Länder)</structure:Description>
+<structure:Description xml:lang="fr">Union européenne (27 pays)</structure:Description>
+</structure:Code>
+<structure:Code value="EA">
+<structure:Description xml:lang="en">Euro area (EA11-2000, EA12-2006, EA13-2007, EA15-2008, EA16-2010, EA17-2013, EA18-2014, EA19)</structure:Description>
+<structure:Description xml:lang="de">Euroraum (EA11-2000, EA12-2006, EA13-2007, EA15-2008, EA16-2010, EA17-2013, EA18-2014, EA19)</structure:Description>
+<structure:Description xml:lang="fr">Zone euro (EA11-2000, EA12-2006, EA13-2007, EA15-2008, EA16-2010, EA17-2013, EA18-2014, EA19)</structure:Description>
+</structure:Code>
+<structure:Code value="EA19">
+<structure:Description xml:lang="en">Euro area (19 countries)</structure:Description>
+<structure:Description xml:lang="de">Euroraum (19 Länder)</structure:Description>
+<structure:Description xml:lang="fr">Zone euro (19 pays)</structure:Description>
+</structure:Code>
+<structure:Code value="EA18">
+<structure:Description xml:lang="en">Euro area (18 countries)</structure:Description>
+<structure:Description xml:lang="de">Euroraum (18 Länder)</structure:Description>
+<structure:Description xml:lang="fr">Zone euro (18 pays)</structure:Description>
+</structure:Code>
+<structure:Code value="EA17">
+<structure:Description xml:lang="en">Euro area (17 countries)</structure:Description>
+<structure:Description xml:lang="de">Euroraum (17 Länder)</structure:Description>
+<structure:Description xml:lang="fr">Zone euro (17 pays)</structure:Description>
+</structure:Code>
+<structure:Code value="BE">
+<structure:Description xml:lang="en">Belgium</structure:Description>
+<structure:Description xml:lang="de">Belgien</structure:Description>
+<structure:Description xml:lang="fr">Belgique</structure:Description>
+</structure:Code>
+<structure:Code value="BG">
+<structure:Description xml:lang="en">Bulgaria</structure:Description>
+<structure:Description xml:lang="de">Bulgarien</structure:Description>
+<structure:Description xml:lang="fr">Bulgarie</structure:Description>
+</structure:Code>
+<structure:Code value="CZ">
+<structure:Description xml:lang="en">Czech Republic</structure:Description>
+<structure:Description xml:lang="de">Tschechische Republik</structure:Description>
+<structure:Description xml:lang="fr">République tchèque</structure:Description>
+</structure:Code>
+<structure:Code value="DK">
+<structure:Description xml:lang="en">Denmark</structure:Description>
+<structure:Description xml:lang="de">Dänemark</structure:Description>
+<structure:Description xml:lang="fr">Danemark</structure:Description>
+</structure:Code>
+<structure:Code value="DE">
+<structure:Description xml:lang="en">Germany (until 1990 former territory of the FRG)</structure:Description>
+<structure:Description xml:lang="de">Deutschland (bis 1990 früheres Gebiet der BRD)</structure:Description>
+<structure:Description xml:lang="fr">Allemagne (jusqu'en 1990, ancien territoire de la RFA)</structure:Description>
+</structure:Code>
+<structure:Code value="EE">
+<structure:Description xml:lang="en">Estonia</structure:Description>
+<structure:Description xml:lang="de">Estland</structure:Description>
+<structure:Description xml:lang="fr">Estonie</structure:Description>
+</structure:Code>
+<structure:Code value="IE">
+<structure:Description xml:lang="en">Ireland</structure:Description>
+<structure:Description xml:lang="de">Irland</structure:Description>
+<structure:Description xml:lang="fr">Irlande</structure:Description>
+</structure:Code>
+<structure:Code value="EL">
+<structure:Description xml:lang="en">Greece</structure:Description>
+<structure:Description xml:lang="de">Griechenland</structure:Description>
+<structure:Description xml:lang="fr">Grèce</structure:Description>
+</structure:Code>
+<structure:Code value="ES">
+<structure:Description xml:lang="en">Spain</structure:Description>
+<structure:Description xml:lang="de">Spanien</structure:Description>
+<structure:Description xml:lang="fr">Espagne</structure:Description>
+</structure:Code>
+<structure:Code value="FR">
+<structure:Description xml:lang="en">France</structure:Description>
+<structure:Description xml:lang="de">Frankreich</structure:Description>
+<structure:Description xml:lang="fr">France</structure:Description>
+</structure:Code>
+<structure:Code value="HR">
+<structure:Description xml:lang="en">Croatia</structure:Description>
+<structure:Description xml:lang="de">Kroatien</structure:Description>
+<structure:Description xml:lang="fr">Croatie</structure:Description>
+</structure:Code>
+<structure:Code value="IT">
+<structure:Description xml:lang="en">Italy</structure:Description>
+<structure:Description xml:lang="de">Italien</structure:Description>
+<structure:Description xml:lang="fr">Italie</structure:Description>
+</structure:Code>
+<structure:Code value="CY">
+<structure:Description xml:lang="en">Cyprus</structure:Description>
+<structure:Description xml:lang="de">Zypern</structure:Description>
+<structure:Description xml:lang="fr">Chypre</structure:Description>
+</structure:Code>
+<structure:Code value="LV">
+<structure:Description xml:lang="en">Latvia</structure:Description>
+<structure:Description xml:lang="de">Lettland</structure:Description>
+<structure:Description xml:lang="fr">Lettonie</structure:Description>
+</structure:Code>
+<structure:Code value="LT">
+<structure:Description xml:lang="en">Lithuania</structure:Description>
+<structure:Description xml:lang="de">Litauen</structure:Description>
+<structure:Description xml:lang="fr">Lituanie</structure:Description>
+</structure:Code>
+<structure:Code value="LU">
+<structure:Description xml:lang="en">Luxembourg</structure:Description>
+<structure:Description xml:lang="de">Luxemburg</structure:Description>
+<structure:Description xml:lang="fr">Luxembourg</structure:Description>
+</structure:Code>
+<structure:Code value="HU">
+<structure:Description xml:lang="en">Hungary</structure:Description>
+<structure:Description xml:lang="de">Ungarn</structure:Description>
+<structure:Description xml:lang="fr">Hongrie</structure:Description>
+</structure:Code>
+<structure:Code value="MT">
+<structure:Description xml:lang="en">Malta</structure:Description>
+<structure:Description xml:lang="de">Malta</structure:Description>
+<structure:Description xml:lang="fr">Malte</structure:Description>
+</structure:Code>
+<structure:Code value="NL">
+<structure:Description xml:lang="en">Netherlands</structure:Description>
+<structure:Description xml:lang="de">Niederlande</structure:Description>
+<structure:Description xml:lang="fr">Pays-Bas</structure:Description>
+</structure:Code>
+<structure:Code value="AT">
+<structure:Description xml:lang="en">Austria</structure:Description>
+<structure:Description xml:lang="de">Österreich</structure:Description>
+<structure:Description xml:lang="fr">Autriche</structure:Description>
+</structure:Code>
+<structure:Code value="PL">
+<structure:Description xml:lang="en">Poland</structure:Description>
+<structure:Description xml:lang="de">Polen</structure:Description>
+<structure:Description xml:lang="fr">Pologne</structure:Description>
+</structure:Code>
+<structure:Code value="PT">
+<structure:Description xml:lang="en">Portugal</structure:Description>
+<structure:Description xml:lang="de">Portugal</structure:Description>
+<structure:Description xml:lang="fr">Portugal</structure:Description>
+</structure:Code>
+<structure:Code value="RO">
+<structure:Description xml:lang="en">Romania</structure:Description>
+<structure:Description xml:lang="de">Rumänien</structure:Description>
+<structure:Description xml:lang="fr">Roumanie</structure:Description>
+</structure:Code>
+<structure:Code value="SI">
+<structure:Description xml:lang="en">Slovenia</structure:Description>
+<structure:Description xml:lang="de">Slowenien</structure:Description>
+<structure:Description xml:lang="fr">Slovénie</structure:Description>
+</structure:Code>
+<structure:Code value="SK">
+<structure:Description xml:lang="en">Slovakia</structure:Description>
+<structure:Description xml:lang="de">Slowakei</structure:Description>
+<structure:Description xml:lang="fr">Slovaquie</structure:Description>
+</structure:Code>
+<structure:Code value="FI">
+<structure:Description xml:lang="en">Finland</structure:Description>
+<structure:Description xml:lang="de">Finnland</structure:Description>
+<structure:Description xml:lang="fr">Finlande</structure:Description>
+</structure:Code>
+<structure:Code value="SE">
+<structure:Description xml:lang="en">Sweden</structure:Description>
+<structure:Description xml:lang="de">Schweden</structure:Description>
+<structure:Description xml:lang="fr">Suède</structure:Description>
+</structure:Code>
+<structure:Code value="UK">
+<structure:Description xml:lang="en">United Kingdom</structure:Description>
+<structure:Description xml:lang="de">Vereinigtes Königreich</structure:Description>
+<structure:Description xml:lang="fr">Royaume-Uni</structure:Description>
+</structure:Code>
+<structure:Code value="EEA">
+<structure:Description xml:lang="en">European Economic Area (EEA18-2004, EEA28-2006, EEA30-2013, EEA31)</structure:Description>
+<structure:Description xml:lang="de">Europäischer Wirtschaftsraum (EWR) (EEA18-2004, EEA28-2006, EEA30-2013, EEA31)</structure:Description>
+<structure:Description xml:lang="fr">Espace économique européen (EEE) (EEA18-2004, EEA28-2006, EEA30-2013, EEA31)</structure:Description>
+</structure:Code>
+<structure:Code value="IS">
+<structure:Description xml:lang="en">Iceland</structure:Description>
+<structure:Description xml:lang="de">Island</structure:Description>
+<structure:Description xml:lang="fr">Islande</structure:Description>
+</structure:Code>
+<structure:Code value="NO">
+<structure:Description xml:lang="en">Norway</structure:Description>
+<structure:Description xml:lang="de">Norwegen</structure:Description>
+<structure:Description xml:lang="fr">Norvège</structure:Description>
+</structure:Code>
+<structure:Code value="CH">
+<structure:Description xml:lang="en">Switzerland</structure:Description>
+<structure:Description xml:lang="de">Schweiz</structure:Description>
+<structure:Description xml:lang="fr">Suisse</structure:Description>
+</structure:Code>
+<structure:Code value="TR">
+<structure:Description xml:lang="en">Turkey</structure:Description>
+<structure:Description xml:lang="de">Türkei</structure:Description>
+<structure:Description xml:lang="fr">Turquie</structure:Description>
+</structure:Code>
+<structure:Code value="US">
+<structure:Description xml:lang="en">United States</structure:Description>
+<structure:Description xml:lang="de">Vereinigte Staaten</structure:Description>
+<structure:Description xml:lang="fr">États-Unis</structure:Description>
+</structure:Code>
+</structure:CodeList>
+<structure:CodeList id="CL_TIME_FORMAT" agencyID="SDMX" isFinal="true">
+<structure:Name xml:lang="en">Time Format</structure:Name>
+<structure:Code value="P1Y">
+<structure:Description xml:lang="en">Annual</structure:Description>
+</structure:Code>
+<structure:Code value="P6M">
+<structure:Description xml:lang="en">Semi-annual</structure:Description>
+</structure:Code>
+<structure:Code value="P3M">
+<structure:Description xml:lang="en">Quarterly</structure:Description>
+</structure:Code>
+<structure:Code value="P1M">
+<structure:Description xml:lang="en">Monthly</structure:Description>
+</structure:Code>
+<structure:Code value="P7D">
+<structure:Description xml:lang="en">Weekly</structure:Description>
+</structure:Code>
+<structure:Code value="P1D">
+<structure:Description xml:lang="en">Daily</structure:Description>
+</structure:Code>
+<structure:Code value="PT1M">
+<structure:Description xml:lang="en">Minutely</structure:Description>
+</structure:Code>
+</structure:CodeList>
+<structure:CodeList id="CL_FREQ" agencyID="SDMX" isFinal="true">
+<structure:Name xml:lang="en">Frequency code list</structure:Name>
+<structure:Code value="A">
+<structure:Description xml:lang="en">Annual</structure:Description>
+</structure:Code>
+<structure:Code value="S">
+<structure:Description xml:lang="en">Half-yearly, semester</structure:Description>
+</structure:Code>
+<structure:Code value="Q">
+<structure:Description xml:lang="en">Quarterly</structure:Description>
+</structure:Code>
+<structure:Code value="M">
+<structure:Description xml:lang="en">Monthly</structure:Description>
+</structure:Code>
+<structure:Code value="W">
+<structure:Description xml:lang="en">Weekly</structure:Description>
+</structure:Code>
+<structure:Code value="B">
+<structure:Description xml:lang="en">Business week</structure:Description>
+</structure:Code>
+<structure:Code value="D">
+<structure:Description xml:lang="en">Daily</structure:Description>
+</structure:Code>
+<structure:Code value="H">
+<structure:Description xml:lang="en">Hourly</structure:Description>
+</structure:Code>
+<structure:Code value="N">
+<structure:Description xml:lang="en">Minutely</structure:Description>
+</structure:Code>
+</structure:CodeList>
+<structure:CodeList id="CL_OBS_STATUS" agencyID="EUROSTAT" isFinal="true">
+<structure:Name xml:lang="en">Observation status code list</structure:Name>
+<structure:Code value="b">
+<structure:Description xml:lang="en">break in time series</structure:Description>
+<structure:Description xml:lang="de">Zeitreihenbruch</structure:Description>
+<structure:Description xml:lang="fr">rupture de série</structure:Description>
+</structure:Code>
+<structure:Code value="c">
+<structure:Description xml:lang="en">confidential</structure:Description>
+<structure:Description xml:lang="de">vertraulich</structure:Description>
+<structure:Description xml:lang="fr">confidentiel</structure:Description>
+</structure:Code>
+<structure:Code value="d">
+<structure:Description xml:lang="en">definition differs (see metadata)</structure:Description>
+<structure:Description xml:lang="de">abweichende Definition (siehe Metadaten)</structure:Description>
+<structure:Description xml:lang="fr">définition différente (voir métadonnées)</structure:Description>
+</structure:Code>
+<structure:Code value="e">
+<structure:Description xml:lang="en">estimated</structure:Description>
+<structure:Description xml:lang="de">geschätzt</structure:Description>
+<structure:Description xml:lang="fr">estimé</structure:Description>
+</structure:Code>
+<structure:Code value="f">
+<structure:Description xml:lang="en">forecast</structure:Description>
+<structure:Description xml:lang="de">Prognose</structure:Description>
+<structure:Description xml:lang="fr">prévision</structure:Description>
+</structure:Code>
+<structure:Code value="i">
+<structure:Description xml:lang="en">see metadata (phased out)</structure:Description>
+<structure:Description xml:lang="de">siehe Metadaten (in Zukunft nicht mehr verwendet)</structure:Description>
+<structure:Description xml:lang="fr">voir métadonnées (bientôt supprimé)</structure:Description>
+</structure:Code>
+<structure:Code value="n">
+<structure:Description xml:lang="en">not significant</structure:Description>
+<structure:Description xml:lang="de">unbedeutend</structure:Description>
+<structure:Description xml:lang="fr">non significatif</structure:Description>
+</structure:Code>
+<structure:Code value="p">
+<structure:Description xml:lang="en">provisional</structure:Description>
+<structure:Description xml:lang="de">vorläufig</structure:Description>
+<structure:Description xml:lang="fr">provisoire</structure:Description>
+</structure:Code>
+<structure:Code value="r">
+<structure:Description xml:lang="en">revised</structure:Description>
+<structure:Description xml:lang="de">revidiert</structure:Description>
+<structure:Description xml:lang="fr">révisé</structure:Description>
+</structure:Code>
+<structure:Code value="s">
+<structure:Description xml:lang="en">Eurostat estimate (phased out)</structure:Description>
+<structure:Description xml:lang="de">Eurostat Schätzung (in Zukunft nicht mehr verwendet)</structure:Description>
+<structure:Description xml:lang="fr">estimation Eurostat (cet attribut sera bientôt supprimé)</structure:Description>
+</structure:Code>
+<structure:Code value="u">
+<structure:Description xml:lang="en">low reliability</structure:Description>
+<structure:Description xml:lang="de">geringe Zuverlässigkeit</structure:Description>
+<structure:Description xml:lang="fr">peu fiable</structure:Description>
+</structure:Code>
+<structure:Code value="z">
+<structure:Description xml:lang="en">not applicable</structure:Description>
+<structure:Description xml:lang="de">nicht zutreffend</structure:Description>
+<structure:Description xml:lang="fr">non applicable</structure:Description>
+</structure:Code>
+</structure:CodeList>
+</CodeLists>
+
+<Concepts>
+<structure:ConceptScheme agencyID="EUROSTAT" id="CONCEPTS" isFinal="true">
+<structure:Name xml:lang="en">Concepts</structure:Name>
+<structure:Concept id="FREQ"><structure:Name xml:lang="en">Frequency</structure:Name>
+</structure:Concept>
+<structure:Concept id="unit"><structure:Name xml:lang="en">Unit of measure</structure:Name>
+<structure:Name xml:lang="de">Maßeinheit</structure:Name>
+<structure:Name xml:lang="fr">Unité de mesure</structure:Name>
+</structure:Concept>
+<structure:Concept id="coicop"><structure:Name xml:lang="en">Classification of individual consumption by purpose - 1998 (COICOP)</structure:Name>
+<structure:Name xml:lang="de">Klassifikation der Verwendungszwecke des Individualverbrauchs - 1998 (COICOP)</structure:Name>
+<structure:Name xml:lang="fr">Classification des fonctions de consommation des ménages - 1998 (COICOP)</structure:Name>
+</structure:Concept>
+<structure:Concept id="geo"><structure:Name xml:lang="en">Geopolitical entity (reporting)</structure:Name>
+<structure:Name xml:lang="de">Geopolitische Meldeeinheit</structure:Name>
+<structure:Name xml:lang="fr">Entité géopolitique (déclarante)</structure:Name>
+</structure:Concept>
+<structure:Concept id="TIME_PERIOD"><structure:Name xml:lang="en">Time period or range</structure:Name>
+</structure:Concept>
+<structure:Concept id="OBS_VALUE"><structure:Name xml:lang="en">Observation Value</structure:Name>
+</structure:Concept>
+<structure:Concept id="OBS_STATUS"><structure:Name xml:lang="en">Observation Status</structure:Name>
+</structure:Concept>
+<structure:Concept id="TIME_FORMAT"><structure:Name xml:lang="en">Time Format</structure:Name>
+</structure:Concept>
+</structure:ConceptScheme>
+</Concepts>
+
+<KeyFamilies>
+<structure:KeyFamily id="prc_hicp_midx_DSD" agencyID="EUROSTAT" isFinal="true" isExternalReference="false"><structure:Name xml:lang="en">prc_hicp_midx_DSD</structure:Name>
+
+<structure:Components>
+<structure:Dimension conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="FREQ" codelistAgency="SDMX" codelist="CL_FREQ" isFrequencyDimension="true"/>
+<structure:Dimension conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="unit" codelistAgency="ESTAT" codelist="CL_UNIT" crossSectionalAttachDataSet="false" crossSectionalAttachGroup="false" crossSectionalAttachSection="true" crossSectionalAttachObservation="false"></structure:Dimension>
+<structure:Dimension conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="coicop" codelistAgency="ESTAT" codelist="CL_COICOP" crossSectionalAttachDataSet="false" crossSectionalAttachGroup="false" crossSectionalAttachSection="true" crossSectionalAttachObservation="false"></structure:Dimension>
+<structure:Dimension conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="geo" codelistAgency="ESTAT" codelist="CL_GEO" crossSectionalAttachDataSet="false" crossSectionalAttachGroup="false" crossSectionalAttachSection="true" crossSectionalAttachObservation="false"></structure:Dimension>
+<structure:TimeDimension conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="TIME_PERIOD"><structure:TextFormat textType="String"></structure:TextFormat>
+</structure:TimeDimension>
+<structure:PrimaryMeasure conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="OBS_VALUE">
+<structure:TextFormat textType="Double"></structure:TextFormat>
+</structure:PrimaryMeasure>
+
+<structure:Attribute conceptRef="TIME_FORMAT" conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" codelistAgency="SDMX" codelist="CL_TIME_FORMAT" attachmentLevel="Series" assignmentStatus="Mandatory"></structure:Attribute>
+<structure:Attribute conceptSchemeRef="CONCEPTS" conceptSchemeAgency="EUROSTAT" conceptRef="OBS_STATUS" codelistAgency="EUROSTAT" codelist="CL_OBS_STATUS" attachmentLevel="Observation" assignmentStatus="Conditional" crossSectionalAttachDataSet="false" crossSectionalAttachGroup="false" crossSectionalAttachSection="false" crossSectionalAttachObservation="true"><structure:TextFormat textType="String"></structure:TextFormat>
+</structure:Attribute>
+</structure:Components>
+</structure:KeyFamily>
+</KeyFamilies>
+
+</Structure>

@@ -1,9 +1,9 @@
 
-##Load the Data##
+##Upload the Data##
 This part is not specific to the Nowcasting plugin. There are multiple ways the data in JDemetra+. Let's explore two options:
 
-- Load data from an Excel file. For instance, download the file [_GermanExample.xls_]() that we have prepared and save it.  It is crucial to make sure the dates are in the first column and the name of the series is in the first row.
-- Load data from an SDMX file. Eurostat distributes most of the data in this format. For example, here you can download datasets in SDMX-ML format for some business cycle indicators for the European Union:
+- Load data from an Excel file. For instance, you can use the file [_GermanExample.xls_](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Data and Models/DE/GermanExample.xlsx) that we have prepared and save it in your PC. If you want to use your own data file, it is crucial to make sure the dates are in the first column and the name of the series is in the first row.
+- Load data from an SDMX file. This format is used by Eurostat to distribute most of its data. For example, here you can download datasets in SDMX-ML format for some business cycle indicators for the European Union:
 	- [Unemployment level](https://open-data.europa.eu/en/data/dataset/HuhJ5kr24H1ymxpaDkamxA) 	
 	- [HICP](https://open-data.europa.eu/en/data/dataset/eWEhQZ17tyHTWf7CdyHrA)
 	- [Tourism number of nights spent](https://open-data.europa.eu/en/data/dataset/vRkVEpAUZQg9sbvTIhfGA)

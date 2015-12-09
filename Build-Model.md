@@ -65,6 +65,7 @@ The first unobserved factors in the sample is assumed either to be equal to zero
 As shown in the video, one may want to build a new model with identical properties as the previous one, but with one extra factor that loads on a variable that could be important for the German business cycle ([this hypothesis can be tested]()). Go to the workspace window and `right click` on the model you want to modify. Select "Clone". 
    
 You can see that a new model will be added to the list of models that already exist inside your workspace. Proceed as before (`right click`) with this new model, and select the option "Rename". Call it "Model r=3, p=3", in reference to the fact that it has now three factors following a VAR(3). 
+
 ![SaveWorkspace](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/SaveWorkspace.gif) 
 
 
@@ -76,7 +77,4 @@ An XML file with name _"NowGermany_24_11_2015"_ is created. Such a file can be o
 
   
   
-
-
-
 

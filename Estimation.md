@@ -48,7 +48,7 @@ The following video shows how to proceed with the estimation of a large dynamic 
 ![Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EstimationIter.gif) 
 
 
-The information displayed at shows a continuous increase in the likelihood, with large improvements during the numerical optimization process, particularly at the first step of each block of five iterations. 
+The information displayed  shows a continuous increase in the likelihood, with large improvements during the numerical optimization process, particularly at the first step of each block of five iterations. 
 
 **Estimation speed** depends on the size of the model. Models with one or two factors will be estimated in less than five seconds, also when the number of variables is large. However, the estimation of models like the one used in this example may take about 30 minutes to converge. 
 
