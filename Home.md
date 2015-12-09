@@ -8,9 +8,9 @@ Examples constructed or replicated with JDemetra+:
 - [US output-inflation interactions](http://fr.slideshare.net/DaviddeAntonioLiedo/a-realtime-forecasting-evaluation-library-for-jdemetra-45630748), by Charles, Maggi, Palate and de-Antonio-Liedo, NBB (_R&D_)
 
 
+##Content##
 ![MainTabs](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/MainTabs.png) 
 
-##Content##
 
 - [x] [Open Workspace, Models, and Refresh Data (`MODEL tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Basic-Actions) 
 
