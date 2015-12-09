@@ -11,11 +11,11 @@ Open the workspace **BM2014_JAE**, which contains three different versions of th
 - The second model is exactly the same. The only difference is that it will be estimated using the Expectation-Maximization (EM) algorithm.
 - The last model is again identical, but it is estimated using the whole sample. 
 
-This figure shows how to open the worskpace containing the three models and subsequently activate on of them by double clicking on it. Notice that the model that is active is displayed on the right-hand side window and it includes four different tabs, which will be described throughout this wiki.  
+This figure shows how to open the worskpace containing the three models and subsequently activate one of them by double clicking on it. Notice that the model 'Large DFM r=5, p=2 (first vintage)' is active is displayed on the right-hand side window and it includes four different tabs (), which will be described throughout this wiki.  
 
  ![OpeningModel](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OpenModel.gif) 
  
-  Right clicking on any of the models included in the Worspace tab (left-hand side of the screen), you will have the following options:
+Right clicking on any of the models included in the Worspace tab (left-hand side of the screen), you will have the following options:
 - Delete
 - Rename
 - Clone: a new copy of the model is created and it has its own life independent of the one used as a model. The references to the data sources remain unchanged too, but refreshing the data in the clone model does not automatically refresh the data in the original model (and also not the other way round)
