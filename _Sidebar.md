@@ -6,8 +6,8 @@
 
 - [x] [Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 
-- [x] [News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
+- [ ] [News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 
-- [x] [Real-Time Simulation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
+- [ ] [Real-Time Simulation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
  
  
