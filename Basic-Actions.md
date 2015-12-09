@@ -11,7 +11,11 @@ Open the workspace **BM2014_JAE**, which contains three different versions of th
 - The second model is exactly the same. The only difference is that it will be estimated using the Expectation-Maximization (EM) algorithm.
 - The last model is again identical, but it is estimated using the whole sample. 
 
-This figure shows how to open the worskpace containing the three models and subsequently activate one of them by double clicking on it. Notice that the model `Large DFM r=5, p=2 NumOptim(first vintage)`  is active is displayed on the right-hand side window and it includes four different tabs (`MODEL`,`PROCESSING`,`OUTPUT`, `NEWS` and `SIMULATION` ), which will be described throughout this wiki.  
+This figure shows how to open the worskpace containing the three models and subsequently activate one of them by double clicking on it. Notice that the model with name
+
+`Large DFM (r=5, p=2) Data=first vintage, Est=NumOptim`  
+
+is active is displayed on the right-hand side window and it includes four different tabs (`MODEL`,`PROCESSING`,`OUTPUT`, `NEWS` and `SIMULATION` ), which will be described throughout this wiki.  
 
  ![OpeningModel](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OpenModel.gif) 
  
