@@ -4,11 +4,11 @@
  
 Examples built with JDemetra+_Nowcasting_ :
  
-- [Nowcasting Belgium](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2427578), by de-Antonio-Liedo, NBB (_R&D_)
+- [Nowcasting Belgium](http://ec.europa.eu/eurostat/documents/3217494/7114363/KS-GP-15-002-EN-N.pdf/d9058a50-353c-436a-91f0-d606e1e7d988), by de-Antonio-Liedo (2015) _Eurostat Review of National Accounts and Macroeconomic Indicators_,  **2**, 7-41.
 - [US output-inflation interactions](http://fr.slideshare.net/DaviddeAntonioLiedo/a-realtime-forecasting-evaluation-library-for-jdemetra-45630748), by Charles, Maggi, Palate and de-Antonio-Liedo, NBB (_R&D_)
 - Nowcasting Euro Area GDP ([download model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/EA/EA.rar))
-- Nowcasting Spanish GDP  ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/ES/ES.rar))
-- Nowcasting German GDP ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/DE/DE.rar) or download [presentation]())
+- Nowcasting Spanish GDP, _under revision_ ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/ES/ES.rar))
+- Nowcasting German GDP ([download  data and model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/DE/DE.rar) or download [presentation](http://www.slideshare.net/DaviddeAntonioLiedo/kiel-fe-public))
 - Forecasting models for business cycle indicators in all the European Union countries: [download data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/BDCOMP/BDCOMP.rar) and  feel free to add more data to build **your own** models.
  
 ##Content##
@@ -20,7 +20,7 @@ Examples built with JDemetra+_Nowcasting_ :
 	- [Load the data first](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Load-Data) 
 	- [Build a model for your data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Build-Model) 
 - [x] [Estimation (`PROCESSING tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation)
-- [x] [Estimation Output (`OUTPUT tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
+- [x] [Results from the estimation (`OUTPUT tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
 - [x] [Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 - [ ] [News Analysis (`NEWS tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 - [ ] [Real-Time Simulation (`SIMULATION tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
