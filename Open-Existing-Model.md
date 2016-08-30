@@ -3,7 +3,7 @@
  
 A workspace can contain a large number of models. Let's consider a dynamic factor model for the euro area proposed in the empirical application of one of the reference papers in the field of nowcasting. The largest model proposed by [Banbura and Modugno (2010)](https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1189.pdf) accounts for the comovements of 101 indicators in terms of only five factors, r=5, following a VAR(p) with p=2. 
 
-Open the workspace [**BM2014_JAE**](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/Banbura_and_Modugno_2014_Example/Banbura_and_Modugno_2014_Example.rar), which contains three different versions of the same model. They only differ because of the sample used for the estimation of its parameters and the optimization method used to maximize the likelihood: 
+Open the workspace [**BM2014_JAE**](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/Banbura_Modugno_2014_Example/Banbura_Modugno_2014_Example.rar), which contains three different versions of the same model. They only differ because of the sample used for the estimation of its parameters and the optimization method used to maximize the likelihood: 
 
 ###1. Open a Model ###
 
