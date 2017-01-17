@@ -70,18 +70,3 @@ We have compared the performance of two models at forecasting GDP growth over th
 
 	
 
-
-	
-	
-
-
-## Reading News  ##
-[to be completed]
-###The concept ###
-###Example based on US data ###
-
-## Real-Time Simulation  ##
-[to be completed]
-###Incorporating the calendar of release dates###
-###Evaluation of point forecasts###
-###Nowcasting uncertainty###

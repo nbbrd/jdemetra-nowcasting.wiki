@@ -20,6 +20,7 @@ is active is displayed on the right-hand side window and it includes four differ
  ![OpeningModel](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OpenModel.gif) 
  
 Right clicking on any of the models included in the Worspace tab (left-hand side of the screen), you will have the following options:
+
 - Delete
 - Rename
 - Clone: a new copy of the model is created and it has its own life independent of the one used as a model. The references to the data sources remain unchanged too, but refreshing the data in the clone model does not automatically refresh the data in the original model (and also not the other way round)
@@ -27,7 +28,8 @@ Right clicking on any of the models included in the Worspace tab (left-hand side
 
 ###2. Refreshing the data to be read by the model ###
 
-You can see the name of the active model in the general menu bar. Only one model can be activated at a time. By clicking on it, as shown below, you will have the following options:
+You can see the name of the active model in the general menu bar. Only one model can be activated at a time. By clicking on its name, which appears in the bar, as shown below, you will have the following options:
+
 - Refresh
 - Archive
 - Remove last archieve
