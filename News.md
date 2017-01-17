@@ -25,7 +25,7 @@ One month later, at the end of December of 2017, our dataset is updated. In orde
 
 Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visualize the updated forecast together with the previous one.  The weight of each piece of news at updating the forecast for each period, which is represented in the equation below, is displayed in the form of a table.  
 
-![newsequation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/newsequation.gif)
+![newsequ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/newsequation.png)
 
 ![Refresh](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/RefreshNews.gif)
 
