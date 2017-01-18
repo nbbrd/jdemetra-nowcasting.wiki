@@ -25,6 +25,10 @@ Examples built with JDemetra+_Nowcasting_ :
 - [x] [Examples: Analysis of Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 - [x] [News Analysis (`NEWS tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 - [x] [Real-Time Simulation (`SIMULATION tab`)](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
+  - [Simulation set-up](https://github.com/nbbrd/jdemetra-nowcasting/wiki/SimulSetup)
+  - [Visual Evaluation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/SimulVisual)
+  - [Accuracy Tests](https://github.com/nbbrd/jdemetra-nowcasting/wiki/SimulTests)
+  - [Forecasting Uncertainty](https://github.com/nbbrd/jdemetra-nowcasting/wiki/SimulRMSE)
  
 ##Overview##
  ![OverviewTags](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OverviewTabs.gif) 

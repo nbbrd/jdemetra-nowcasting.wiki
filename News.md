@@ -23,7 +23,7 @@ Here, we assume that we are happy with the model and we want to start using it. 
 
 One month later, at the end of December of 2016, our dataset is updated. In order to make the model read that new data and update the forecasts, we simply have to click on the `Refresh` option. 
 
-Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visualize the updated forecast together with the previous one.  The weight of each piece of news at updating the forecast for each period, which is represented in the equation below, is displayed in the form of a table.  
+Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visualize the updated forecast together with the previous one.  The weight of each piece of news at updating the forecast for each period, which is represented in the equation below, is displayed in the form of a table. It is wise to save the updated workspace under a name that contains the date, e.g. Model_25November2015.   If you do this every two weeks, you will accumulate many different workshops that you can use to keep track of your history of updates.
 
 ![newsequ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/newsequation.png)
 
@@ -31,14 +31,7 @@ Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visual
 
 Also within the tab  `NEWS`, you can click on *Impacts* to see how the forecasting revision, i.e. the new forecast minus the previous one, is decomposed in terms of the news. Thus, the table contains the impacts, which are given by the weights of the news times their size. Below, you will find two examples where we analyse the contribution of the different news at forecasting for both German GDP and the euro area aggregate. 
 
-###Example 1: Updating euro area GDP ###
-This example shows that there are many indicators contributing to the update of the nowcast for GDP over a horizon of one year, starting from the last quarter of 2016.  The first column in the table represents the periods for which we have data releases. The news is the difference between the second and third columns, i.e. the expected value of the data release minus the actual value. The impacts displayed in the remaining columns represent the product of the weights displayed in the equation above and the news. If you scroll down, you will be able to see which indicators happen to have the largest contribution for this particular update.
+###Examples###
+[Example 1: euro area GDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/NewsE1)
 
-![EANews](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EAGDP_Update.gif)
-
-
-###Example 2: Updating German GDP ###
-This second example is identical to the previous one. The same explanations apply. We simply look at a different variable, German GDP growth. In this case, the contribution of the various indicators at updating German GDP is different than in the previous example, even if both updates are generated simultaneously with the same model.
-
-![GermanNews](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/DEGDP_Update.gif)
-
+[Example 2: German GDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/NewsE2)
