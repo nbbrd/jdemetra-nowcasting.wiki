@@ -9,5 +9,5 @@
 - [x] [Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
 - [x] [Examples](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
 - [x] [News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
-- [x] [Real-Time Simulation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simuil)
+- [x] [Real-Time Simulation ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
  
