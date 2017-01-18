@@ -5,9 +5,15 @@ Here we show how to interpret revisions in the forecasts in terms of surprises i
 
 
 ###The concept ###
-This figure represents two consecutive information sets and the weights associated to the news.  Note that the weight's subindex corresponds to each one of the pieces of news, while the upper index h refers to the target variable, which is next quarter's GDP growth. In practice, the updated information set may contain not only additional data points but also revisions for past values.
+This figure represents in a simplified manner two consecutive information sets and the weights associated to the news.  Note that the weight's subindex corresponds to each one of the pieces of news, while the upper index h refers to the target variable, which is next quarter's GDP growth. In practice, the updated information set may contain not only additional data points but also revisions for past values.
 
 ![News](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/news.png)
+
+All those new data releases (and data revisions) are converted into news by the model and those news, which is the difference between the released value and the one expected by the model, will determine the extent to which the forecasts are revised. In this figure, we represent the mapping from this news onto the forecast for GDP in both Germany and the euro area as a whole.
+
+The forecasting updates are represented as follows:
+![newsequ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/newsequation.png)
+where the weights are given by the Kalman filter gain.
 
 As shown in the examples, the graphical interface proposed allows users to  understand how the forecasting revisions can be decomposed in terms of the news components for the various indicators. The news with the largest impact will be quickly identified in a barchart.
 
@@ -23,9 +29,8 @@ Here, we assume that we are happy with the model and we want to start using it. 
 
 One month later, at the end of December of 2016, our dataset is updated. In order to make the model read that new data and update the forecasts, we simply have to click on the `Refresh` option. 
 
-Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visualize the updated forecast together with the previous one.  The weight of each piece of news at updating the forecast for each period, which is represented in the equation below, is displayed in the form of a table. It is wise to save the updated workspace under a name that contains the date, e.g. Model_25November2015.   If you do this every two weeks, you will accumulate many different workshops that you can use to keep track of your history of updates.
+Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visualize the updated forecast together with the previous one.  The weight of each piece of news at updating the forecast for each period, which was represented in the equation above, is displayed in the form of a table. It is wise to save the updated workspace under a name that contains the date, e.g. Model_25November2015.   If you do this every two weeks, you will accumulate many different workshops that you can use to keep track of your history of updates.
 
-![newsequ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/newsequation.png)
 
 ![Refresh](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/RefreshNews.gif)
 
