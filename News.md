@@ -19,9 +19,9 @@ Open the workspace that contains your model and double click on it.  Only one mo
 - Remove last archive
 - Unlock
 
-Here, we assume that we are happy with the model and we want to start using it. Before finishing the analysis and **exiting the program**, click on `Archive` and, very important, **save the workspace**.  The Archive action, which freezes the model and the data, needs to be saved so that it can be accessed next time you want the model to update the forecasts on the basis of new data. In our examples, the model was archived at the end of November of 2017. 
+Here, we assume that we are happy with the model and we want to start using it. Before finishing the analysis and **exiting the program**, click on `Archive` and, very important, **save the workspace**.  The Archive action, which freezes the model and the data, needs to be saved so that it can be accessed next time you want the model to update the forecasts on the basis of new data. In our examples, the model was archived at the end of November of 2016. 
 
-One month later, at the end of December of 2017, our dataset is updated. In order to make the model read that new data and update the forecasts, we simply have to click on the `Refresh` option. 
+One month later, at the end of December of 2016, our dataset is updated. In order to make the model read that new data and update the forecasts, we simply have to click on the `Refresh` option. 
 
 Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visualize the updated forecast together with the previous one.  The weight of each piece of news at updating the forecast for each period, which is represented in the equation below, is displayed in the form of a table.  
 
@@ -37,7 +37,7 @@ This example shows that there are many indicators contributing to the update of 
 ![EANews](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EAGDP_Update.gif)
 
 
-###Example 2: Updating German area GDP ###
+###Example 2: Updating German GDP ###
 This second example is identical to the previous one. The same explanations apply. We simply look at a different variable, German GDP growth. In this case, the contribution of the various indicators at updating German GDP is different than in the previous example, even if both updates are generated simultaneously with the same model.
 
 ![GermanNews](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/DEGDP_Update.gif)
