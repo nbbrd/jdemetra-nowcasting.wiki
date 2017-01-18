@@ -1,7 +1,7 @@
 ## Build a Nowcasting Model ##
 Here we show how to generate a model, in a few simple steps: 
 
-###1.Create a new Model###
+###1. Create a new Model###
 
 Go to the menu STATISTICAL METHODS and select the option Nowcasting. Select the type of nowcasting model desired. For example, "dynamic factor models".
  

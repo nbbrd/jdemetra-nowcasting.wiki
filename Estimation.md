@@ -43,7 +43,7 @@ Not necessary to iterate until convergence: in this exaple, 15 iterations.
 
 
 ###2. Example ###
-The following video shows how to proceed with the estimation of a large dynamic factor model with r=7 factors and p=3 lags accounting for the dynamics of N=101 indicators. This model has a relatively large number of parameters that have to be estimated. Also, the size of the state equation is very large (7x3x**5**=105 )because quarterly variables load on a weighted average of the last **five** factors, as discussed in the page [Build a Nowcasting Model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Build a Nowcasting Model) (section 3.1). 
+The following video shows how to proceed with the estimation of a large dynamic factor model with r=7 factors and p=3 lags accounting for the dynamics of N=101 indicators. This model has a relatively large number of parameters that have to be estimated. Also, the size of the state equation is very large (7x3x**5**=105 )because quarterly variables in the  [measurement equation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Build-Model#31-define-the-measurement-equation) load on a weighted average of the last **five** factors. 
 
 ![Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EstimationIter.gif) 
 

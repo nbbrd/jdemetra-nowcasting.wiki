@@ -1,17 +1,15 @@
-
 ## Estimation Results ##
-###1. Content of the Output Tab ###
-Output tab of each model contains all the results. The figure below presents the tree structure that includes all relevant information.
+The `OUTPUT ` tab of each model contains all the results. The figure below presents the tree structure that includes all relevant information.
 
 ![Estimation Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/EstimationResults.png)
 
 By clicking on each one of the branches of this tree, the corresponding results will be dynamically computed using the data and the estimated parameters:
 
-####The **"Input"** branch####
+####1. The **"Input"** branch####
 
 It contains information regarding the model specification, estimation options and input data (both original and transformed). This is obviously not part of the estimation output, but it is presented in the Output tab so that it can be easily access and copied by the user.
 
-####The **"Estimation"** branch####
+####2. The **"Estimation"** branch####
 
 It contains all the estimaton results.
 
@@ -32,7 +30,7 @@ It contains all the estimaton results.
 	![AnalysisIRF](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/AnalysisIRF.gif)
 
 
-####The **"Forecasts"** branch####
+####3. The **"Forecasts"** branch####
 Forecasts based on the information set used in the estimation stage:
 
 - `DATA`: Grid containing the forecasts for the transformed data, e.g. differenced, seasonally adjusted, and corrected for outliers. 
@@ -43,5 +41,5 @@ Forecasts based on the information set used in the estimation stage:
 
 	![NewsUncertainty](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/NewsUncertainty.gif)
 
-####The **"Forecasts Simulation"** branch####
-This the last branch of the results. It contains data and graphs  only if simulations based on recursive or rolling estimation schemes have taken place. This part will be discussed in detail in the [Real-Time simulation]() section.
+####4. The **"Forecasts Simulation"** branch####
+This the last branch of the results. It contains data and graphs  only if simulations based on recursive or rolling estimation schemes have taken place. This part will be discussed in detail in the [Real-Time simulation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul) section.

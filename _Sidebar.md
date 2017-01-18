@@ -2,12 +2,20 @@
 
 
 - [x] [Open an Existing Model ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Open-Existing-Model) 
+	- [Open a model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Open-Existing-Model#1-open-a-model) 
+	- [Refresh the data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Open-Existing-Model#2-refreshing-the-data-to-be-read-by-the-model)  
 - [x] Create a New Model 
 	- [Load the data first](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Load-Data) 
 	- [Build a model for your data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Build-Model) 
 - [x] [Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation)
+	- [Options: EM, Levenberg-Marquardt](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation#1-options) 
+	- [Example: Estimating a large model](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation#2-example) 
 - [x] [Results](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results)
+	- [Estimation: fit, residuals, etc](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results#the-estimation-branch) 
+	- [Forecasts](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results#the-forecasts-branch) 
 - [x] [Examples](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples)	
+  - [Comparing models](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples#example-1-simple-model-comparisons)
+  - [Conditional forecasts](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples#example-2-conditional-forecasts)   	
 - [x] [News Analysis ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 	- [Example 1: euro area GDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/NewsE1)
 	- [Example 2: German GDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/NewsE2)
