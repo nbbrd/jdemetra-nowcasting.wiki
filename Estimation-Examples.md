@@ -1,11 +1,12 @@
 
-##Example 1: simple model comparisons##
-In the section 	[Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation) we have discussed an  [example](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/Banbura_Modugno_2014_Example/Banbura_Modugno_2014_Example.rar) where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We can actually conclude, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. 
+##Are we sure we have a global maximum?##
+In the section 	[Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation) we have discussed an atypical example where the estimation results of a model could depend on whether we use the EM algorithm, which in our opinion should be used only to obtain starting values, or numerical optimization. We can actually conclude, based on the vintage of data available at the middle of November of 1999, that the second alternative results on the  highest likelihood for the model. 
 
 <center>![LikelihoodEvolution](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/LikelihoodEvolution.png) </center>
 
-Here, we will compare the resulting output of both approaches. In both cases we are dealing with exactly the same model specification, but it can be interpreted as if there were two different models. Before tackling the subject of [Real-Time Simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
- which can be used to assess which of the alternatives yields better forecasts, we can already have a general overview of the two alternative maximum-likelihood results.
+
+In both cases we are dealing with exactly the same model specification, but it can be interpreted as if there were two different models. Before tackling the subject of [Real-Time Simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
+ which can be used to assess which of the alternatives yields better forecasts, we can already have a general overview of the two alternative maximum-likelihood results. The following discussion also serves the purpose of illustrating the possibility a global maximum may be difficult to find when the models are largely parameterized and therefore users are encouraged to check whether alternative starting values and estimation options help to improve the likelihood.
 
 ###Which method provides us with a better in-sample fit for GDP growth?###
 All the results available in the output tab can be compared across models using the graphical tools available in *J*Demetra*+* (e.g. Tools>Container>Chart). Note that the data underlying all the graphs can also be copied and pasted to Excel, so users have some flexibility to analyse the results and perform exercises such as the one described here. We first open the two models in different tabs, and then we compare actual GDP growth with the signal extracted using the the two alternative estimation methods. As shown in the video,  `OUTPUT` tab contains these results inside the [**Estimation**](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results#2-the-estimation-branch) branch/`FIT`/ "Signals vs Data". The "signal" data or the fitted values  displayed in the graph are copied onto the chart and are renamed:
@@ -26,10 +27,10 @@ As more and more data enters the model, both estimation procedures turn out to y
 - Two alternative parameter estimates may be translated into alternative correlation patterns in the data, which may imply two different ways to read the economy.
 
 
-##Example 2: Conditional forecasts ##
 
+##Conditional forecasts ##
 
-The two alternative parameter estimates corresponding to the same model ([see example above](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples#example-1-simple-model-comparisons)) can imply alternative ways to represent the data. The exercise described below serves as an introduction to the two topics that will be discussed later on:
+Once the model has been estimated, we can use it to forecast all the variables included in the measurement equation. The two alternative parameter estimates corresponding to the same model in [our example above](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Examples#example-1-simple-model-comparisons) define two alternative ways to represent the data. The exercise described below serves as an introduction to the two topics that will be discussed later on:
  [Reading News](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 and  [Real-Time Simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
 
@@ -55,13 +56,13 @@ It turns out that the model with the highest likelihood is also the one that  wh
 
 ![Scenario](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/Scenario.png)
 
-#### -[x] Understanding the results####
+- [x] **Understanding the results**  
 
 Can we decompose the difference between the unconditional forecast and the one conditional on the realization of surveys and financial variables. Such decomposition is needed to understand what are the indicators helping us to have a good estimation of the GDP growth rates. 
 
 Because of the dependence of all indicators on five common factors, understanding what are the most relevant variables in the conditioning information set is not straightforward. Luckily, such decomposition is given by the [news analysis](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News) that will be introduced later on.
 
-#### -[x] Which model yields the best forecasts?####
+- [x] **Which model yields the best forecasts?**
 
 We have compared the conditional forecasts of both models over the Great Recession, and concluded by looking at a simple graph that one of the models is clearly superior. However, a more systematic evaluation of the forecasts would be required ([real-time simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)) if we aim to answer questions such as:
 
