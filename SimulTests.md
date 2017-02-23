@@ -156,8 +156,6 @@ of York, 15/15
 
 - Diebold, F.X. and R.S. Mariano (1995). <a href="http://dx.doi.org/10.1016/j.ijforecast.2006.03.001">Comparing predictive accuracy</a>. *Journal of Business and Economic Statistics*. **13**, 253-265
 
--  Harvey, Leybourne and Newbold (1998). <a href="https://www.jstor.org/stable/1392581?seq=1#page_scan_tab_contents
-">Tests for forecast encompassing</a>. *Journal of Business and Economic Statistics*. **16**, 254-259
+-  Harvey, Leybourne and Newbold (1998). <a href="https://www.jstor.org/stable/1392581?seq=1#page_scan_tab_contents">Tests for forecast encompassing</a>. *Journal of Business and Economic Statistics*. **16**, 254-259
 
-- De Antonio Liedo , D. (2017). <a href="](![Felibrary](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf
-">A forecasting evaluation library for *J*Demetra*+*</a>. Technical note, National Bank of Belgium.
+- De Antonio Liedo , D. (2017). <a href="https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf">A forecasting evaluation library for *J*Demetra*+*</a>. Technical note, National Bank of Belgium.
