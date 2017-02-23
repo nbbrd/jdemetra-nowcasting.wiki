@@ -1,6 +1,8 @@
 ## Estimation with Maximum Likelihood ##
 ###1. Options ###
-By clicking on the `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png)  option of **Processing** tab, you can combine select the options to estimate the parameters.  Once selected, you can click on the `estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)  to proceed with the estimation. The estimation results can be deleted by clicking on the `clear` icon ![Clear](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/edit-clear_16x16.png). This action ensures that previous results, including the sample means, are completely erased and are not used in the estimation as starting values.
+The estimation options are illustrated here using the following workspace  ([example based on Banbura and Modugno, 2014](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/Banbura_Modugno_2014_Example/Banbura_Modugno_2014_Example.rar))
+
+By clicking on the `tools`  ![M](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/preferences-system_16x16.png)  option of `PROCESSING` tab, you can combine select the options to estimate the parameters.  Once selected, you can click on the `estimation` icon ![ComplileArrow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/compile_16x16.png)  to proceed with the estimation. The estimation results can be deleted by clicking on the `clear` icon ![Clear](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/edit-clear_16x16.png). This action ensures that previous results, including the sample means, are completely erased and are not used in the estimation as starting values.
 
  ![NumOptim](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ProcessingTab.png)  
 

@@ -7,7 +7,7 @@ The illustrations of this page have been taken from the paper by [Basselier, De-
 ![dataflow](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/RealtimeDataflow.gif)
 
 
-However, the information coming from a detailed calendar is essential to build realistic forecasting simulations. Fortunately, we show below that such information can be introduced in *J*Demetra+Nowcasting in a straightforward manner without the need to use simplifications: one just needs to specify in the  `MODEL` tab the publication lag for each indicator in terms of days. Surveys, which are often released before the month has ended, will require the specification of a negative publication lag. As it is clear from the picture below, the `MODEL` tab that we use to parameterize the factor model is also used here to model the real-time dataflow:
+It is common in the academic literature to define stylized representations of the data availability in order to avoid dealing with the complexity of real-time dataflow. However, the information coming from a detailed calendar may be essential to build **realistic forecasting simulations**. Fortunately, we show below that such information can be introduced in *J*Demetra+Nowcasting in a straightforward manner without the need to use simplifications: one just needs to specify in the  `MODEL` tab the publication lag for each indicator in terms of days. Surveys, which are often released before the month has ended, will require the specification of a negative publication lag. As it is clear from the picture below, the `MODEL` tab that we use to parameterize the factor model is also used here to model the real-time dataflow:
 
 
 ![setup](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/SimulationSetup.png)

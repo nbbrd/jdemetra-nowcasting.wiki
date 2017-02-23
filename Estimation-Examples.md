@@ -1,10 +1,14 @@
 
 ##Example 1: simple model comparisons##
-In the section 	[Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation) we have discussed an example where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We concluded, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. Here, we will compare the resulting output of both approaches, which consider exactly the same model specification. Before tackling the subject of [Real-Time Simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
+In the section 	[Estimation](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation) we have discussed an  [example](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/Banbura_Modugno_2014_Example/Banbura_Modugno_2014_Example.rar) where the estimation results of a model could depend on whether we use the EM algorithm or numerical optimization. We can actually conclude, based on the vintage of data available at the middle of November of 1999, that the second alternative provides the model with a higher likelihood. 
+
+<center>![LikelihoodEvolution](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/LikelihoodEvolution.png) </center>
+
+Here, we will compare the resulting output of both approaches. In both cases we are dealing with exactly the same model specification, but it can be interpreted as if there were two different models. Before tackling the subject of [Real-Time Simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
  which can be used to assess which of the alternatives yields better forecasts, we can already have a general overview of the two alternative maximum-likelihood results.
 
 ###Which method provides us with a better in-sample fit for GDP growth?###
-All the results available in the output tab can be compared across models using the graphical tools available in *J*Demetra*+* (e.g. Tools>Container>Chart). Note that the data underlying all the graphs can also be copied and pasted to Excel, so users have some flexibility to analyse the results and perform exercises such as the one described here. We first open the two model tabs, and then we compare actual GDP growth with the signal extracted using the the two alternative estimation methods:
+All the results available in the output tab can be compared across models using the graphical tools available in *J*Demetra*+* (e.g. Tools>Container>Chart). Note that the data underlying all the graphs can also be copied and pasted to Excel, so users have some flexibility to analyse the results and perform exercises such as the one described here. We first open the two models in different tabs, and then we compare actual GDP growth with the signal extracted using the the two alternative estimation methods. As shown in the video,  `OUTPUT` tab contains these results inside the [**Estimation**](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results#2-the-estimation-branch) branch/`FIT`/ "Signals vs Data". The "signal" data or the fitted values  displayed in the graph are copied onto the chart and are renamed:
 
 ![CompareFitGDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/CompareFitGDP.gif)
 
@@ -29,12 +33,12 @@ The two alternative parameter estimates corresponding to the same model ([see ex
  [Reading News](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News)
 and  [Real-Time Simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)
 
-This problem of forecasting conditional on a certain information set containing information about the future is from a computational point of view identical to the problem of nowcasting in the presence of timely information or leading indicators. In this example, there are only two concepts that need to be defined:
+This problem of nowcasting in the presence of timely information or leading indicators is from a computational point of view  identical to forecasting conditional on a certain information set containing the future evolution of certain variables. The example described below is simple, but it can inspire more interesting exercises beyond the scope of nowcasting. At this stage, there are only two concepts that need to be defined:
 
 1. Unconditional forecast: E[GDP(t+h)  | Info available in October 1999 ]
 2. Conditional forecast: E[GDP(t+h)  | Info available in October 1999 + Surveys and Financial data until T  ]. 
 
-This idea can be understood as follows. Suppose that GDP and all hard data stops being published from 1999 onwards and we have to obtain a simple estimate of growth for the euro area on the basis of Surveys and financial data.  Can we count on both models to extract the growth signal during the Great recession? In practice, we need to calculate the expected growth rate conditional on the surveys and financial variables available for the whole sample, and compare those results with the actual growth rates of the economy. 
+The concept of conditional forecast can be understood as follows. Suppose that GDP and all hard data stops being published from 1999 onwards and we have to obtain a simple estimate of growth for the euro area on the basis of Surveys and financial data.  Can we count on both models to extract the growth signal during the Great recession? In practice, we need to calculate the expected growth rate conditional on the surveys and financial variables available for the whole sample, and compare those results with the actual growth rates of the economy. 
 
 ###How to calculate the conditional forecasts in this example?###
 
@@ -44,19 +48,22 @@ This idea can be understood as follows. Suppose that GDP and all hard data stops
 
 ###Results###
 
+For each one of the two "models", we have copied the fitted values corresponding to GDP growth from the  `OUTPUT` tab (inside [**Estimation**](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Estimation-Results#2-the-estimation-branch) branch/  `FIT`/ "Signals vs Data", we copy the "Signal" displayed in the graph). Interestingly, those fitted values are available for the the period of time we want to predict conditioning on the *Surveys* and *Financial* blocks (conditional forecast).
+
 It turns out that the model with the highest likelihood is also the one that  whose conditional expectations for growth are most comparable to the reality. 
+
 
 ![Scenario](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/Scenario.png)
 
-####Understanding the results####
+#### -[x] Understanding the results####
 
 Can we decompose the difference between the unconditional forecast and the one conditional on the realization of surveys and financial variables. Such decomposition is needed to understand what are the indicators helping us to have a good estimation of the GDP growth rates. 
 
 Because of the dependence of all indicators on five common factors, understanding what are the most relevant variables in the conditioning information set is not straightforward. Luckily, such decomposition is given by the [news analysis](https://github.com/nbbrd/jdemetra-nowcasting/wiki/News) that will be introduced later on.
 
-####Which model yields the best forecasts?####
+#### -[x] Which model yields the best forecasts?####
 
-We have compared the performance of two models at forecasting GDP growth over the Great Recession, and concluded by looking at a simple graph that one of the models is clearly superior. However, a more systematic evaluation of the forecasts would be required ([real-time simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)) if we aim to answer questions such as:
+We have compared the conditional forecasts of both models over the Great Recession, and concluded by looking at a simple graph that one of the models is clearly superior. However, a more systematic evaluation of the forecasts would be required ([real-time simulations ](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Simul)) if we aim to answer questions such as:
 
 - Which model produces better GDP forecasts two months before the official release?
 - How does forecasting uncertainty decrease when more and more information enters the information set?
