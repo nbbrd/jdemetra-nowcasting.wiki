@@ -1,11 +1,6 @@
 ### Quantifying and Testing Forecasting Accuracy###
 
-
-Quantitative results regarding the quality of the forecast can be visualized as follows:
-
-![](http://i.imgur.com/AmQkEXj.png)
-
-The various results are organized in the form of tables and can be copied and pasted externally. 
+The various results are organized in the form of tables and can be copied and pasted externally. As shown in the video, one can focus the evaluation on a particular subsample by simply clicking on the  `Filter sample` button in the upper-right corner of the table:
 
 ![](http://i.imgur.com/2IqQ4KC.gif)
 
@@ -57,14 +52,14 @@ data, they are useful only when comparing different methods at forecasting the s
 - The third row contains scaled errors, which is the solution proposed by [Hyndmnn and Koehler (2006)](http://dx.doi.org/10.1016/j.ijforecast.2006.03.001) to quantify forecasting accuracy independently of scale. In practice, the scaled errors are obtained by dividing the errors by the mean absolute error of the random walk over the evaluation sample. Therefore, the three measures will be smaller than one if the forecasts are more precise than those of a random walk.
 
 
-The last way to eliminate the scale dependency is to use an ARIMA model as a naïve benchmark against which our forecasts can be compared. The three blocks of measures obtained for a given nowcasting model are divided by those resulting from a univariate benchmark (ARIMA) recursively specified and estimated for each time series by the most recent implementation of the TRAMO algorithm:
+Our proposed way to eliminate the scale dependency is to simply use an ARIMA model as a naïve benchmark against which our forecasts can be compared. Thus, the three blocks of measures obtained for a given nowcasting model are divided by those resulting from a univariate benchmark (ARIMA) recursively specified and estimated for each time series by the most recent implementation of the TRAMO algorithm:
 
 ![](http://i.imgur.com/LCfjQOh.png) 
 
 
 ### B. Testing ###
 
-The algorithms used in version 2.0. of *J*Demetra*+* represent the the first attempt to let users decide whether the nowcasts produced at a given point in time are *significantly* different from those coming from a univariate benchmark. For detailed information, click on the technical note ["A forecasting evaluation library for *J*Demetra*+*"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
+The algorithms used in the current version of *J*Demetra*+* represent the first attempt to let users decide whether the nowcasts produced at a given point in time are *significantly* different from those coming from a univariate benchmark. For detailed information, click on the technical note ["A forecasting evaluation library for *J*Demetra*+*"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
 
 #### Overview of all tests ####
 Summing up, we follow the original formulation of the **Diebold-Mariano** (henceforth **DM**) test, which looks at the forecast errors differentials to test the null hypothesis that the difference between our (e.g. squared) errors and those of a benchmark (i.e. loss differential) are equal to zero. The test statistic is defined as the sample average of the loss differential, which should be close to zero under the null, divided the the [Newey-West HAC](http://www.ssc.wisc.edu/~kwest/publications/1980/A%20Simple%20PSD%20HAC%20Covariance%20Matrix.pdf) estimator of the variance, and converges asympotically to a standard normal disbribution.  
@@ -125,15 +120,21 @@ The **DM** test has been used since 1995 in spite of its well known size distors
 
 Warnings:
 
-- As highlighted by [Diebold (2015)](http://www.tandfonline.com/doi/abs/10.1080/07350015.2014.983236), we warn users against the temptation of using the DM test for *model* comparisons. The test, which is based on a given subsample of simulated out-of-sample forecast errors, is mainly useful to evaluate predictive accuracy during particular historical episodes.  
+- As highlighted by [Diebold (2015)](http://www.tandfonline.com/doi/abs/10.1080/07350015.2014.983236),  one should be warned against the temptation of using the DM test for *model* comparisons. The test, which is based on a given subsample of simulated out-of-sample forecast errors, is mainly useful to evaluate predictive accuracy during particular historical episodes.  
 - The graphical interface allows the user to change the evaluation period in the blink of a click. Thus, it is very easy to check whether the results are robust or not to the addition or deletion of parts of the sample. By  discarding the possibility that results are driven by the choice of the evaluation sample, one can insure against the oversize problem. Formal *robust* tests for evaluating accuracy have been independently proposed by [Hansen and Timmerman (2011)]( http://www.eui.eu/Documents/DepartmentsCentres/Economics/Researchandteaching/Conferences/TSEConference-NewDevelopmentsinTimeSeries/Hansen.pdf) and [Rossi and Inoue (2012)](http://www.tandfonline.com/doi/abs/10.1080/07350015.2012.693850).
 
 
 #### Visualization in *J*Demetra*+* ####
 
-The figure below shows that the tests results are displayed in the lower part of the window. As it can be shown below for the case of German GDP growth, the p-values of the DM test are slightly below 0.2 when the forecast is made from 68 to 60 days *before* the end of the quarter. Results for information sets ranging from -59 to 0 (end of the quarter) and from +1 to +44 (one day before the official GDP release) are not visible in this image, but they can displayed within *J*Demetra*+* by  moving the lower bar to the right.
+The figure below shows that the tests results are displayed in the lower part of the table. 
 
-When the FSA-DM test is used, the exact p-values are not displayed (unless you place the mouse pointer on the corresponding cell. In this case, we simply fill the cells with an increasingly saturated colour tone when the p-values are within the intervals [0.2, 0.1), [0.1, 0.05),[0.05, 0), respectively. No colour is applied when the p-value is larger than 0.2. As mentioned in the summary table above, the values reported for the test "our model encompasses the benchmark" are associated to the weight of the benchmark, which turns out to be close to zero in our example, so we do not reject the null hypothesis. The next raw corresponds to the test "our model encompasses the benchmark", which contains the weights associated to our model, which become increasingly close to one as we approach the end of the quarter we are forecasting. In the example, we can see that 66 days before the end of the quarter, the green colour indicates that the null hypothesis is rejected. For further clarifications regarding the interpretation of the tests and their implementation, please read the technical note ["A forecasting evaluation library for *J*Demetra*+*"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
+- As it can be shown below for the case of German GDP growth, the p-values of the DM test are slightly below 0.2 when the forecast is made from 68 to 60 days *before* the end of the quarter. Results for information sets ranging from -59 to 0 (end of the quarter) and from +1 to +44 (one day before the official GDP release) are not visible in this image, but they can displayed within *J*Demetra*+* by  moving the lower bar to the right.
+- When the FSA-DM test is used, the exact p-values are not displayed. In this case, we simply fill the cells with an increasingly saturated colour tone when the p-values are within the intervals [0.2, 0.1), [0.1, 0.05),[0.05, 0), respectively. No colour is applied when the p-value is larger than 0.2; which happens to be the case in our example. 
+- As mentioned in the summary table above, the values reported for the test "our model encompasses the benchmark" are associated to the weight of the benchmark, which turns out to be close to zero in our example, so we do not reject the null hypothesis. 
+- The next row corresponds to the test "our model encompasses the benchmark", which contains the weights associated to our model, which become increasingly close to one as we approach the end of the quarter we are forecasting. In the example, we can see that 66 days before the end of the quarter, the green colour indicates that the null hypothesis is rejected. 
+- The next two rows test whether bias and autocorrelation are significant. It is not the case in our example.
+ 
+For further clarifications regarding the interpretation of the tests and their implementation, please read the technical note ["A forecasting evaluation library for *J*Demetra*+*"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
 
 
 ![](http://i.imgur.com/d4ySe6c.png)
@@ -158,7 +159,5 @@ of York, 15/15
 -  Harvey, Leybourne and Newbold (1998). <a href="https://www.jstor.org/stable/1392581?seq=1#page_scan_tab_contents
 ">Tests for forecast encompassing</a>. *Journal of Business and Economic Statistics*. **16**, 254-259
 
-
-
-- De Antonio Liedo , D. (2017). [A forecasting evaluation library for *J*Demetra*+*](![Felibrary](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf)
-). Technical note, National Bank of Belgium.
+- De Antonio Liedo , D. (2017). <a href="](![Felibrary](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf
+">A forecasting evaluation library for *J*Demetra*+*</a>. Technical note, National Bank of Belgium.

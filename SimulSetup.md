@@ -8,3 +8,5 @@ Once we have modeled the real-time dataflow, we need to decide for how many year
 - Running the simulation can take a long time if the estimation options require a very large number of iterations or the convergence criteria are very strict. 
 - Before starting to run the forecasting simulations, the program will ask you to specify a folder where the forecasts will be stored. However, it is not necessary to look at it, since all results are also accessible through the `OUTPUT` tab.
 
+	![](http://i.imgur.com/AmQkEXj.png)
+
