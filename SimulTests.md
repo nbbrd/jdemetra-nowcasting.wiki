@@ -8,15 +8,6 @@ The various results are organized in the form of tables and can be copied and pa
 
 The forecasts errors resulting for a given subsample are averaged in different ways, as shown in the following table:
 
- 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-baqh{text-align:center;vertical-align:top}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-9hbo{font-weight:bold;vertical-align:top}
-</style>
 <table class="tg">
   <tr>
     <th class="tg-baqh"></th>
@@ -43,40 +34,26 @@ The forecasts errors resulting for a given subsample are averaged in different w
     <td class="tg-baqh">MdA(S)E</td>
   </tr>
 </table>
-<!---I made this table using this tool: http://www.tablesgenerator.com/html_tables --->
-
 
 - The first row represents the widely used Root Mean Squared Error (RMSE), Mean Absolute Error (MAE) and Mediean Absolute Error (MdAE). For a precise definition, check for example [Hyndmnn and Koehler (2006)](http://dx.doi.org/10.1016/j.ijforecast.2006.03.001). Given that those measures depend on the scale of the
 data, they are useful only when comparing different methods at forecasting the same set of variables. 
 - In order to be able to compare different methods across data sets that have different scales, one can look at percentage errors (second row). The percentage error is undefined it the variable happens to hits close enough to the value zero. Moreover, it has been argued that the MA(P)E and MdA(P)E put a hevier penalty on positive errors than on negative errors. This problem is solved as in [Makridakis (1993)](http://www.sciencedirect.com/science/article/pii/016920709390044N?via%3Dihub) by slightly modifying the definition of percentage error (the "symmetric" absolute percentage error is defined by dividing the absolute error by the sum of the actual value and forecast). 
 - The third row contains scaled errors, which is the solution proposed by [Hyndmnn and Koehler (2006)](http://dx.doi.org/10.1016/j.ijforecast.2006.03.001) to quantify forecasting accuracy independently of scale. In practice, the scaled errors are obtained by dividing the errors by the mean absolute error of the random walk over the evaluation sample. Therefore, the three measures will be smaller than one if the forecasts are more precise than those of a random walk.
 
-
 Our proposed way to eliminate the scale dependency is to simply use an ARIMA model as a naïve benchmark against which our forecasts can be compared. Thus, the three blocks of measures obtained for a given nowcasting model are divided by those resulting from a univariate benchmark (ARIMA) recursively specified and estimated for each time series by the most recent implementation of the TRAMO algorithm:
 
 ![](http://i.imgur.com/LCfjQOh.png) 
 
-
-### B. Testing ###
+### B. Testing
 
 The algorithms used in the current version of *J*Demetra*+* represent the first attempt to let users decide whether the nowcasts produced at a given point in time are *significantly* different from those coming from a univariate benchmark. For detailed information, click on the technical note ["A forecasting evaluation library for *J*Demetra*+*"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
 
-#### Overview of all tests ####
+#### Overview of all tests
+
 Summing up, we follow the original formulation of the **Diebold-Mariano** (henceforth **DM**) test, which looks at the forecast errors differentials to test the null hypothesis that the difference between our (e.g. squared) errors and those of a benchmark (i.e. loss differential) are equal to zero. The test statistic is defined as the sample average of the loss differential, which should be close to zero under the null, divided the the [Newey-West HAC](http://www.ssc.wisc.edu/~kwest/publications/1980/A%20Simple%20PSD%20HAC%20Covariance%20Matrix.pdf) estimator of the variance, and converges asympotically to a standard normal disbribution.  
 
 The **DM** test has been used since 1995 in spite of its well known size distorsion (i.e. the hypothesis that our forecasts are significantly different from those of the benchmark will be rejected by mistake more often than expected from the test design). The oversize problem, which can be more visible in small samples, is fixed by deviating from the standard asymptotic theory: we follow the proposal by **Coroneo and Iacone (2016)**, which is referred to as Fixed Smoothing Asymptotics (henceforth, **FSA**) . Based on this idea, our evaluation of point forecasts is reported as follows:
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-cmwg{background-color:#ffccc9;text-align:center;vertical-align:top}
-.tg .tg-baqh{text-align:center;vertical-align:top}
-.tg .tg-9ia8{background-color:#cadfb8;text-align:center;vertical-align:top}
-.tg .tg-9hbo{font-weight:bold;vertical-align:top}
-.tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
-.tg .tg-14nr{background-color:#bbdaff;text-align:center;vertical-align:top}
-</style>
 <table class="tg">
   <tr>
     <th class="tg-9hbo">Test</th>
@@ -115,8 +92,6 @@ The **DM** test has been used since 1995 in spite of its well known size distors
     <td class="tg-cmwg">red</td>
   </tr>
 </table>
-<!---I made this table using this tool: http://www.tablesgenerator.com/html_tables --->
-
 
 Warnings:
 
@@ -124,7 +99,7 @@ Warnings:
 - The graphical interface allows the user to change the evaluation period in the blink of a click. Thus, it is very easy to check whether the results are robust or not to the addition or deletion of parts of the sample. By  discarding the possibility that results are driven by the choice of the evaluation sample, one can insure against the oversize problem. Formal *robust* tests for evaluating accuracy have been independently proposed by [Hansen and Timmerman (2011)]( http://www.eui.eu/Documents/DepartmentsCentres/Economics/Researchandteaching/Conferences/TSEConference-NewDevelopmentsinTimeSeries/Hansen.pdf) and [Rossi and Inoue (2012)](http://www.tandfonline.com/doi/abs/10.1080/07350015.2012.693850).
 
 
-#### Visualization in *J*Demetra*+* ####
+#### Visualization in JDemetra+
 
 The figure below shows that the tests results are displayed in the lower part of the table. 
 
@@ -134,28 +109,21 @@ The figure below shows that the tests results are displayed in the lower part of
 - The next row corresponds to the test "our model encompasses the benchmark", which contains the weights associated to our model, which become increasingly close to one as we approach the end of the quarter we are forecasting. In the example, we can see that 66 days before the end of the quarter, the green colour indicates that the null hypothesis is rejected. 
 - The next two rows test whether bias and autocorrelation are significant. It is not the case in our example.
  
-For further clarifications regarding the interpretation of the tests and their implementation, please read the technical note ["A forecasting evaluation library for *J*Demetra*+*"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
-
+For further clarifications regarding the interpretation of the tests and their implementation, please read the technical note ["A forecasting evaluation library for JDemetra+"](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf).
 
 ![](http://i.imgur.com/d4ySe6c.png)
 
+### References used
 
+- Hyndman R. and A. B. Koehler (2006). [Another look at measures of
+forecast accuracy](http://dx.doi.org/10.1016/j.ijforecast.2006.03.001). *International Journal of Forecasting*. **22**, 679-688
 
-
-
-
-
-### References used  ###
-
-- Hyndman R. and A. B. Koehler (2006). <a href="http://dx.doi.org/10.1016/j.ijforecast.2006.03.001">Another look at measures of
-forecast accuracy</a>. *International Journal of Forecasting*. **22**, 679-688
-
-- Coroneo, L. and F. Iacone (2016). <a href="https://www.york.ac.uk/media/economics/documents/discussionpapers/2015/1515.pdf">Comparing predictive accuracy
-in small samples using Fixed-smoothing asymptotics.</a>  Discussion Papers University
+- Coroneo, L. and F. Iacone (2016). [Comparing predictive accuracy](https://www.york.ac.uk/media/economics/documents/discussionpapers/2015/1515.pdf)
+in small samples using Fixed-smoothing asymptotics.  Discussion Papers University
 of York, 15/15
 
 - Diebold, F.X. and R.S. Mariano (1995). <a href="http://dx.doi.org/10.1016/j.ijforecast.2006.03.001">Comparing predictive accuracy</a>. *Journal of Business and Economic Statistics*. **13**, 253-265
 
--  Harvey, Leybourne and Newbold (1998). <a href="https://www.jstor.org/stable/1392581?seq=1#page_scan_tab_contents">Tests for forecast encompassing</a>. *Journal of Business and Economic Statistics*. **16**, 254-259
+-  Harvey, Leybourne and Newbold (1998). [Tests for forecast encompassing](https://www.jstor.org/stable/1392581?seq=1#page_scan_tab_contents). *Journal of Business and Economic Statistics*. **16**, 254-259
 
-- De Antonio Liedo , D. (2017). <a href="https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf">A forecasting evaluation library for *J*Demetra*+*</a>. Technical note, National Bank of Belgium.
+- De Antonio Liedo , D. (2017). [A forecasting evaluation library for JDemetra+](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/ForecastingEvaluationLibrary.pdf). Technical note, National Bank of Belgium.

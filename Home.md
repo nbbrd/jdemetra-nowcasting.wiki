@@ -12,7 +12,7 @@ Examples built with JDemetra+_Nowcasting_ :
 - Nowcasting German GDP ([download  data and model workspace](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/DE/DE.rar) or download [presentation](http://www.slideshare.net/DaviddeAntonioLiedo/kiel-fe-public))
 - Forecasting models for business cycle indicators in all the European Union countries: [download data](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/BDCOMP/BDCOMP.rar) and  feel free to add more data to **build your own** models.
  
-##Content##
+## Content
 ![MainTabs](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/MainTabs.png) 
 
 
@@ -38,6 +38,6 @@ Examples built with JDemetra+_Nowcasting_ :
   - [Accuracy Tests](https://github.com/nbbrd/jdemetra-nowcasting/wiki/SimulTests)
   - [Forecasting Uncertainty](https://github.com/nbbrd/jdemetra-nowcasting/wiki/SimulRMSE)
  
-##Overview##
+## Overview
  ![OverviewTags](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/OverviewTabs.gif) 
 

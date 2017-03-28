@@ -1,4 +1,4 @@
-### Nowcasting uncertainty###
+### Nowcasting uncertainty
 
 Rather than looking at the forecasts for each period of time, we can focus on the average performance  of the model over a given sample in function of how close we are to the publication date of the target variable.  The graph below represents the squared root mean squared error (RMSE) in the y-axis in function of the number of days before (-) or after (+) the end of the quarter (i.e. the forecasting horizon). 
 

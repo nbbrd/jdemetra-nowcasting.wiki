@@ -1,5 +1,5 @@
+## Upload the Data
 
-##Upload the Data##
 This part is not specific to the Nowcasting plugin. There are multiple ways to upload the data in JDemetra+. Let's explore two options:
 
 - Load data from an Excel file. For instance, you can use the file [_GermanExample.xls_](https://github.com/nbbrd/jdemetra-nowcasting/wiki/Models_and_Data/DE/GermanExample.xlsx) that we have prepared and save it in your PC. If you want to use your own data file, it is crucial to make sure the dates are in the first column and the name of the series is in the first row.

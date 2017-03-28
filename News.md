@@ -1,10 +1,7 @@
-## Reading News  ##
-
+## Reading News
 Here we show how to interpret revisions in the forecasts in terms of surprises in new data releases. The illustrations of this page have been constructed using with the model developed by [Basselier, De-Antonio-Liedo and Langenus (2016)](https://www.dropbox.com/s/bpzovfcuvf84ixn/EASurveys.pdf?dl=0). Download the paper for an explanation of the methodology and the relevant references. 
 
-
-
-###The concept ###
+### The concept
 This figure represents in a simplified manner two consecutive information sets and the weights associated to the news.  Note that the weight's subindex corresponds to each one of the pieces of news, while the upper index h refers to the target variable, which is next quarter's GDP growth. In practice, the updated information set may contain not only additional data points but also revisions for past values.
 
 ![News](https://github.com/nbbrd/jdemetra-nowcasting/wiki/images/news.png)
@@ -17,7 +14,7 @@ where the weights are given by the Kalman filter gain.
 
 As shown in the examples, the graphical interface proposed allows users to  understand how the forecasting revisions can be decomposed in terms of the news components for the various indicators. The news with the largest impact will be quickly identified in a barchart.
 
-###Steps: Archive, Refresh and Update forecasts
+### Steps: Archive, Refresh and Update forecasts
 Open the workspace that contains your model and double click on it.  Only one model can be activated at a time and its name will appear in the menu bar next to "statistical models". By clicking on its name, you will have the following options:
 
 - Refresh
@@ -36,7 +33,7 @@ Once this is done, we can go to the tab  `NEWS` and click on *Weights* to visual
 
 Also within the tab  `NEWS`, you can click on *Impacts* to see how the forecasting revision, i.e. the new forecast minus the previous one, is decomposed in terms of the news. Thus, the table contains the impacts, which are given by the weights of the news times their size. Below, you will find two examples where we analyse the contribution of the different news at forecasting for both German GDP and the euro area aggregate. 
 
-###Examples###
+### Examples
 [Example 1: euro area GDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/NewsE1)
 
 [Example 2: German GDP](https://github.com/nbbrd/jdemetra-nowcasting/wiki/NewsE2)
